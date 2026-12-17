@@ -1,0 +1,27 @@
+# Checked against the project environment on Python 3.13.
+# CUDA-specific PyTorch wheels may require a matching PyTorch/Python/CUDA setup.
+
+# Backend
+fastapi==0.140.0
+uvicorn[standard]==0.51.0
+python-multipart==0.0.32
+SQLAlchemy==2.0.51
+pydantic==2.13.4
+pydantic-settings==2.14.2
+
+# Data/configuration
+PyYAML==6.0.3
+python-dotenv==1.2.2
+requests==2.34.2
+numpy==2.5.3
+pillow==12.3.0
+
+# Computer vision / AI
+opencv-python==5.0.0.93
+ultralytics==8.4.106
+torch==2.14.0
+torchvision==0.29.0
+
+# Tests
+pytest==9.1.1
+httpx==0.28.1

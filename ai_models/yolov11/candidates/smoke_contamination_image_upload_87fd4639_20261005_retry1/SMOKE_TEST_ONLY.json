@@ -1,0 +1,29 @@
+{
+  "run_type": "smoke_test_only",
+  "deployable": false,
+  "accuracy_claim_permitted": false,
+  "warning": "Trained on one image and one box only. This will overfit and is not suitable for evaluation or deployment.",
+  "source_archive": "C:\\Users\\Gunachandar\\Desktop\\Image Upload 87fd4639_yolo.zip",
+  "source_archive_sha256": "4e89a22ade32bac43d93255b149a79de15d42fd4230e5f40c24adb49d583fa6b",
+  "image_count": 1,
+  "box_count": 1,
+  "classes": [
+    "contamination"
+  ],
+  "epochs": 1,
+  "image_size": 640,
+  "batch_size": 1,
+  "device": "cuda:0",
+  "held_out_validation_performed": false,
+  "test_performed": false,
+  "ultralytics_post_training_evaluation_performed": true,
+  "post_training_evaluation_data": "same single training image",
+  "post_training_evaluation_is_valid": false,
+  "post_training_evaluation_note": "Ultralytics automatically evaluated the candidate on the training image after the epoch. These metrics are not validation or test results and must not be used as accuracy evidence.",
+  "base_checkpoint": "D:\\mushroom-farm-ai\\ai_models\\yolov11\\runs\\mushroom_contamination_kaggle_gpu\\weights\\best.pt",
+  "base_checkpoint_sha256": "a6e6af7c0b02866aebf5903165d4ccdbbb9c8d58ecb4edac69d9c66e49aed645",
+  "production_checkpoint_modified": false,
+  "candidate_checkpoint": "D:\\mushroom-farm-ai\\ai_models\\yolov11\\candidates\\smoke_contamination_image_upload_87fd4639_20261005_retry1\\weights\\best.pt",
+  "candidate_checkpoint_sha256": "1ee94cb740378507abbd8e94f96b3d98137dee7d638570077530d565b0f91a99",
+  "trained_at_utc": "2026-10-05T07:39:18.423424+00:00"
+}

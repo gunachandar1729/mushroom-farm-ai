@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "version": "2026-09-30-dataset-integration-candidates-v1",
+  "generated_on": "2026-09-30",
+  "production_models_modified": false,
+  "raw_archives_modified": false,
+  "metrics_not_measured": {
+    "farm_generalization": "NOT MEASURED",
+    "production_model_performance": "NOT MEASURED",
+    "health_classifier_performance_on_external_disease_dataset": "NOT MEASURED",
+    "maturity_detector_performance": "NOT MEASURED",
+    "roboflow_dataset_metrics": "NOT MEASURED"
+  },
+  "prepared_datasets": [
+    {
+      "dataset": "Bangladesh mushroom species/category classification",
+      "task": "species_category_classification",
+      "source_archive": "D:\\download\\Mushroom Image Dataset (Bangladesh, 2024).zip",
+      "source_archive_sha256": "1069DBAF99401705CCA9708E0464B065FB36B3B83D465642B3A9C000E10A5EA7",
+      "source_image_count": 850,
+      "prepared_unique_images": 833,
+      "excluded_exact_archive_duplicates": 17,
+      "split_method": "64-bit grayscale average-hash connected components, Hamming threshold 4; group-aware split; seed 42",
+      "class_counts_by_split": {
+        "train": {
+          "Button Mushroom": 61,
+          "Golden Oyster Mushroom": 45,
+          "Oyster Mushroom": 34,
+          "White oyster": 408,
+          "Yellow Oyster Mushroom": 35
+        },
+        "val": {
+          "Button Mushroom": 13,
+          "Golden Oyster Mushroom": 10,
+          "Oyster Mushroom": 7,
+          "White oyster": 88,
+          "Yellow Oyster Mushroom": 7
+        },
+        "test": {
+          "Button Mushroom": 13,
+          "Golden Oyster Mushroom": 10,
+          "Oyster Mushroom": 7,
+          "White oyster": 88,
+          "Yellow Oyster Mushroom": 7
+        }
+      },
+      "validation": "passed; no exact, near-duplicate, or group leakage",
+      "prepared_path": "data/prepared/bangladesh_mushroom_2024/species_classification"
+    },
+    {
+      "dataset": "Mushroom disease image-level classification",
+      "task": "disease_health_classification_review_only",
+      "source_archive": "D:\\download\\Mushroom Disease Dataset (Healthy, Single Infected.zip",
+      "source_archive_sha256": "a8b2211628c48a2aabb250617cc032ae56741cee0ccef552a7a2bae88e80a93f",
+      "source_image_count": 761,
+      "prepared_unique_images": 683,
+      "excluded_exact_archive_duplicates": 35,
+      "excluded_exact_project_overlaps": 43,
+      "split_method": "64-bit grayscale average-hash connected components, Hamming threshold 4; group-aware split; seed 42",
+      "class_counts_by_split": {
+        "train": {
+          "Healthy": 188,
+          "Mixed_Infected": 193,
+          "Single_Infected": 96
+        },
+        "val": {
+          "Healthy": 40,
+          "Mixed_Infected": 42,
+          "Single_Infected": 21
+        },
+        "test": {
+          "Healthy": 40,
+          "Mixed_Infected": 42,
+          "Single_Infected": 21
+        }
+      },
+      "validation": "passed; no exact, near-duplicate, or group leakage",
+      "label_mapping": "review required; no mapping to MycoField four-class health labels",
+      "training_performed": false,
+      "prepared_path": "data/prepared/mushroom_disease_healthy_single_infected/three_class_review_only"
+    },
+    {
+      "dataset": "Oyster mushroom maturity detection",
+      "task": "growth_maturity_detection",
+      "source_directory": "data/oyster_source/extracted/Annotated Oyster Mushroom Images",
+      "source_archive_sha256": null,
+      "source_archive_hash_note": "Local source is an extracted directory; no source archive SHA-256 was available.",
+      "prepared_images": 555,
+      "recognized_boxes": 8242,
+      "image_counts_by_split": {
+        "train": 398,
+        "val": 84,
+        "test": 73
+      },
+      "box_counts_by_split": {
+        "train": {
+          "immature": 3528,
+          "mature": 2301
+        },
+        "val": {
+          "immature": 839,
+          "mature": 355
+        },
+        "test": {
+          "immature": 726,
+          "mature": 493
+        }
+      },
+      "excluded_annotation_rows": {
+        "unknown_class_id_2": 1,
+        "boxes_outside_normalized_bounds": 39
+      },
+      "split_method": "validator-shared 64-bit average hash, Hamming threshold 4, connected components, plus timestamp-burst grouping within 60 seconds; seed 42",
+      "validation": "passed; no exact, near-duplicate, or group leakage",
+      "caveat": "No bag or cultivation-cycle IDs were available; validator cleanliness does not prove farm-unit independence.",
+      "training_performed": false,
+      "prepared_path": "data/prepared/oyster_maturity_detection_v2"
+    }
+  ],
+  "candidate_training": {
+    "dataset": "Bangladesh mushroom species/category classification",
+    "run_path": "ai_models/classifier_candidates/run_20260930_133810_278001",
+    "architecture": "MobileNetV3-Small",
+    "selected_epoch": 5,
+    "test_samples": 125,
+    "test_accuracy": 0.96,
+    "test_macro_f1": 0.8825330601601789,
+    "interpretation": "Measured only on this dataset's held-out split; not a farm or production performance estimate."
+  },
+  "roboflow_sources": {
+    "downloaded": false,
+    "public_metadata_verification": "inconclusive; four pages returned HTTP 403 and two exposed only the upload shell",
+    "counts_labels_licenses_versions_and_terms": "NOT INDEPENDENTLY VERIFIED",
+    "source_inventory_path": "data/reports/dataset_inventory/dataset_inventory.json"
+  }
+}

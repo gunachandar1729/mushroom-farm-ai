@@ -1,0 +1,55 @@
+{
+  "task": "yolo",
+  "data": "data\\prepared\\contamination_clean\\data.yaml",
+  "classes": [
+    "contamination"
+  ],
+  "class_counts": {
+    "train": {
+      "contamination": 539
+    },
+    "val": {
+      "contamination": 124
+    },
+    "test": {
+      "contamination": 123
+    }
+  },
+  "split_counts": {
+    "train": {
+      "images": 520,
+      "label_files": 520,
+      "empty_labels": 0,
+      "objects_by_class": {
+        "contamination": 539
+      }
+    },
+    "val": {
+      "images": 111,
+      "label_files": 111,
+      "empty_labels": 0,
+      "objects_by_class": {
+        "contamination": 124
+      }
+    },
+    "test": {
+      "images": 111,
+      "label_files": 111,
+      "empty_labels": 0,
+      "objects_by_class": {
+        "contamination": 123
+      }
+    }
+  },
+  "image_dimensions": {
+    "640x640": 742
+  },
+  "errors": [],
+  "warnings": [],
+  "group_leakage": [],
+  "exact_duplicates": [],
+  "near_duplicate_leakage": [],
+  "near_duplicate_distance": 4,
+  "near_duplicate_method": "foreground-dct",
+  "duplicate_filenames": []
+}

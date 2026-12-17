@@ -1,0 +1,50 @@
+{
+  "task": "classification",
+  "data": "data\\prepared\\mushroom_disease_healthy_single_infected\\three_class_review_only",
+  "classes": [],
+  "class_counts": {
+    "train": {
+      "Healthy": 188,
+      "Mixed_Infected": 193,
+      "Single_Infected": 96
+    },
+    "val": {
+      "Healthy": 40,
+      "Mixed_Infected": 42,
+      "Single_Infected": 21
+    },
+    "test": {
+      "Healthy": 40,
+      "Mixed_Infected": 42,
+      "Single_Infected": 21
+    }
+  },
+  "split_counts": {
+    "train": {
+      "Healthy": 188,
+      "Mixed_Infected": 193,
+      "Single_Infected": 96
+    },
+    "val": {
+      "Healthy": 40,
+      "Mixed_Infected": 42,
+      "Single_Infected": 21
+    },
+    "test": {
+      "Healthy": 40,
+      "Mixed_Infected": 42,
+      "Single_Infected": 21
+    }
+  },
+  "image_dimensions": {
+    "3024x4032": 627,
+    "4032x3024": 55,
+    "2466x4032": 1
+  },
+  "errors": [],
+  "warnings": [],
+  "group_leakage": [],
+  "exact_duplicates": [],
+  "near_duplicate_leakage": [],
+  "near_duplicate_distance": 4
+}

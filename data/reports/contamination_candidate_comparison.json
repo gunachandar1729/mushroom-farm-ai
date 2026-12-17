@@ -1,0 +1,98 @@
+{
+  "task": "single-class contamination object detection",
+  "status": "CANDIDATE TRAINED; NOT PROMOTED",
+  "dataset": "data/prepared/contamination_clean",
+  "dataset_validation": {
+    "status": "PASS",
+    "exact_duplicate_cross_split_pairs": 0,
+    "near_duplicate_cross_split_pairs": 0,
+    "group_leaks": 0,
+    "structural_errors": 0,
+    "hash_method": "foreground-dct"
+  },
+  "candidate": {
+    "run": "ai_models/candidates/contamination_clean_candidate_20260930_162242_267275",
+    "checkpoint": "D:\\mushroom-farm-ai\\ai_models\\candidates\\contamination_clean_candidate_20260930_162242_267275\\weights\\best.pt",
+    "checkpoint_sha256": "69c6ae157b3acf5a7feb3ff54efd78a60385f23fef5e5495f7d9b3489ba6b1b7",
+    "initial_weights": "yolo11n.pt",
+    "initial_weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+    "training": {
+      "epochs": 10,
+      "image_size": 512,
+      "batch_size": 1,
+      "workers": 0,
+      "device": "0",
+      "seed": 42
+    },
+    "class_mapping": {
+      "0": "contamination"
+    },
+    "validation_metrics": {
+      "precision": 0.7817312017062782,
+      "recall": 0.7220955014094541,
+      "f1": 0.7507308959123705,
+      "map50": 0.7098595449638045,
+      "map50_95": 0.5959022870339235,
+      "per_class_metrics": [
+        {
+          "class_id": 0,
+          "class_name": "contamination",
+          "precision": 0.7817312017062782,
+          "recall": 0.7220955014094541,
+          "map50": 0.7098595449638045,
+          "map50_95": 0.5959022870339235
+        }
+      ]
+    },
+    "test_metrics": {
+      "precision": 0.8866779065165223,
+      "recall": 0.8269839614956899,
+      "f1": 0.8557912402547702,
+      "map50": 0.8771327176838082,
+      "map50_95": 0.658983593220739,
+      "per_class_metrics": [
+        {
+          "class_id": 0,
+          "class_name": "contamination",
+          "precision": 0.8866779065165223,
+          "recall": 0.8269839614956899,
+          "map50": 0.8771327176838082,
+          "map50_95": 0.658983593220739
+        }
+      ]
+    }
+  },
+  "annotation_unmatched_diagnostics": {
+    "split": "test",
+    "images": 111,
+    "annotated_boxes": 123,
+    "prediction_confidence_threshold": 0.25,
+    "matching_iou_threshold": 0.5,
+    "true_positives": 96,
+    "unmatched_predictions_count": 15,
+    "unmatched_annotations_count": 27,
+    "precision_at_threshold": 0.8648648648648649,
+    "recall_at_threshold": 0.7804878048780488,
+    "interpretation": "Unmatched detections are relative to source annotations, not visually verified errors."
+  },
+  "baseline": {
+    "production_checkpoint": "ai_models/yolov11/runs/mushroom_contamination_kaggle_gpu/weights/best.pt",
+    "metrics": "NOT MEASURED as an independent comparison",
+    "reason": "107 of 111 candidate test images were included in the old train split used by the production checkpoint."
+  },
+  "empty_label_negative_metrics": "NOT MEASURED; empty-label images are UNKNOWN and excluded.",
+  "hard_negative_false_positive_categories": "NOT MEASURED; no verified negative/background set.",
+  "semantic_annotation_quality": "NOT MEASURED.",
+  "farm_metrics": "NOT MEASURED; farm-validation set remains empty.",
+  "production_changes": false,
+  "promotion_decision": "NOT APPROVED: no independent production-baseline comparison, no confirmed negatives, semantic annotation quality unverified, and no farm validation.",
+  "verification": {
+    "compileall": "PASS",
+    "backend_pytest": "72 passed, 1 existing Pydantic deprecation warning",
+    "contamination_clean_dataset_validation": "PASS; zero exact, near-duplicate, group leakage, and structural errors"
+  },
+  "production_checkpoint_fingerprints": {
+    "mushroom_detector_best_pt_sha256": "bd49b6c3d1b6bd1d791e2064accb6d29d3639a2ed8ef25d9c4efdd2d46e6f240",
+    "production_contamination_best_pt_sha256": "a6e6af7c0b02866aebf5903165d4ccdbbb9c8d58ecb4edac69d9c66e49aed645"
+  }
+}

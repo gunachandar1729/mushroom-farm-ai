@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1400" viewBox="0 0 2200 1400" role="img" aria-labelledby="title desc">
+  <title id="title">Grovan Vision AI use-case diagram</title>
+  <desc id="desc">Use cases for farm operators, annotators, and model developers within the Grovan Vision AI proof of concept.</desc>
+  <defs>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #17304c; }
+      .title { font-size: 54px; font-weight: 700; }
+      .actor { font-size: 23px; font-weight: 700; }
+      .use { font-size: 22px; }
+      .boundary { fill: #f8fbff; stroke: #4e78bd; stroke-width: 4; rx: 28; }
+      .oval { fill: #ffffff; stroke: #6f8dbb; stroke-width: 3; }
+      .line { stroke: #51657e; stroke-width: 4; fill: none; }
+    </style>
+  </defs>
+  <rect width="2200" height="1400" fill="#f7f9fc"/>
+  <text x="1100" y="100" text-anchor="middle" class="title">GROVAN VISION AI | USE CASES</text>
+  <rect x="650" y="170" width="1460" height="1120" class="boundary"/>
+  <text x="1380" y="225" text-anchor="middle" class="actor">Grovan Vision AI web and annotation workflows</text>
+
+  <!-- Farm operator actor -->
+  <circle cx="250" cy="360" r="34" fill="none" stroke="#17304c" stroke-width="5"/>
+  <path d="M250 394 V510 M190 440 H310 M250 510 L200 580 M250 510 L300 580" class="line"/>
+  <text x="250" y="625" text-anchor="middle" class="actor">Farm operator</text>
+  <!-- Annotator actor -->
+  <circle cx="250" cy="780" r="34" fill="none" stroke="#17304c" stroke-width="5"/>
+  <path d="M250 814 V930 M190 860 H310 M250 930 L200 1000 M250 930 L300 1000" class="line"/>
+  <text x="250" y="1045" text-anchor="middle" class="actor">Dataset annotator</text>
+  <!-- Developer actor -->
+  <circle cx="250" cy="1135" r="34" fill="none" stroke="#17304c" stroke-width="5"/>
+  <path d="M250 1169 V1260 M190 1205 H310 M250 1260 L200 1310 M250 1260 L300 1310" class="line"/>
+  <text x="250" y="1370" text-anchor="middle" class="actor">Model developer</text>
+
+  <!-- Use cases -->
+  <ellipse cx="1000" cy="340" rx="285" ry="64" class="oval"/>
+  <text x="1000" y="348" text-anchor="middle" class="use">View image-backed observations</text>
+  <ellipse cx="1690" cy="340" rx="285" ry="64" class="oval"/>
+  <text x="1690" y="348" text-anchor="middle" class="use">Review environment and camera status</text>
+
+  <ellipse cx="1000" cy="510" rx="285" ry="64" class="oval"/>
+  <text x="1000" y="518" text-anchor="middle" class="use">Submit image for mushroom detection</text>
+  <ellipse cx="1690" cy="510" rx="285" ry="64" class="oval"/>
+  <text x="1690" y="518" text-anchor="middle" class="use">Submit image for contamination screening</text>
+
+  <ellipse cx="1000" cy="680" rx="285" ry="64" class="oval"/>
+  <text x="1000" y="688" text-anchor="middle" class="use">Inspect model output and annotated image</text>
+  <ellipse cx="1690" cy="680" rx="285" ry="64" class="oval"/>
+  <text x="1690" y="688" text-anchor="middle" class="use">Review observation history</text>
+
+  <ellipse cx="1000" cy="865" rx="285" ry="64" class="oval"/>
+  <text x="1000" y="873" text-anchor="middle" class="use">Import and inspect image dataset</text>
+  <ellipse cx="1690" cy="865" rx="285" ry="64" class="oval"/>
+  <text x="1690" y="873" text-anchor="middle" class="use">Draw, edit, and review boxes</text>
+
+  <ellipse cx="1000" cy="1045" rx="285" ry="64" class="oval"/>
+  <text x="1000" y="1053" text-anchor="middle" class="use">Set explicit review status and notes</text>
+  <ellipse cx="1690" cy="1045" rx="285" ry="64" class="oval"/>
+  <text x="1690" y="1053" text-anchor="middle" class="use">Validate and export reviewed YOLO data</text>
+
+  <ellipse cx="1345" cy="1205" rx="320" ry="64" class="oval"/>
+  <text x="1345" y="1213" text-anchor="middle" class="use">Train and evaluate isolated candidate models</text>
+
+  <!-- Actor associations -->
+  <path d="M310 440 L700 340 M310 450 L1405 340 M310 460 L700 510 M310 470 L1405 510 M310 480 L700 680 M310 490 L1405 680" class="line"/>
+  <path d="M310 860 L700 865 M310 875 L1405 865 M310 890 L700 1045 M310 905 L1405 1045" class="line"/>
+  <path d="M310 1200 L1025 1205 M310 1180 L1405 1045" class="line"/>
+
+  <text x="680" y="1270" class="use" fill="#8b4b32">Annotations and exports require explicit human actions.</text>
+  <text x="680" y="1310" class="use" fill="#8b4b32">Training does not promote or replace a production checkpoint.</text>
+</svg>

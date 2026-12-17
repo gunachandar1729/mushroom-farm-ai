@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1500" viewBox="0 0 2000 1500" role="img" aria-labelledby="title desc">
+  <title id="title">Grovan Vision AI use-case diagram</title>
+  <desc id="desc">Clear grouped use-case diagram for farm operators, annotators, and model developers, with role-to-action associations.</desc>
+  <defs>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #17304c; }
+      .title { font-size: 50px; font-weight: 700; }
+      .role { font-size: 19px; font-weight: 700; fill: #53657b; letter-spacing: 1px; }
+      .actor { font-size: 22px; font-weight: 700; }
+      .use { font-size: 20px; }
+      .boundary { fill: #f8fbff; stroke: #4e78bd; stroke-width: 4; rx: 26; }
+      .oval { fill: #ffffff; stroke: #6f8dbb; stroke-width: 3; }
+      .line { stroke: #51657e; stroke-width: 3; fill: none; }
+    </style>
+  </defs>
+  <rect width="2000" height="1500" fill="#f7f9fc"/>
+  <text x="1000" y="88" text-anchor="middle" class="title">GROVAN VISION AI | USE CASES</text>
+  <rect x="610" y="145" width="1300" height="1315" class="boundary"/>
+  <text x="1260" y="195" text-anchor="middle" class="actor">Grovan Vision AI Web Application</text>
+
+  <!-- Farm operator -->
+  <circle cx="240" cy="375" r="30" fill="none" stroke="#17304c" stroke-width="4"/>
+  <path d="M240 405 V505 M190 440 H290 M240 505 L200 560 M240 505 L280 560" class="line"/>
+  <text x="240" y="602" text-anchor="middle" class="actor">Farm operator</text>
+  <path d="M290 455 H480 M480 300 V600" class="line"/>
+  <text x="650" y="260" class="role">OBSERVE AND INSPECT</text>
+  <path d="M480 325 H760 M480 415 H760 M480 505 H760 M480 595 H760" class="line"/>
+  <ellipse cx="1300" cy="325" rx="540" ry="40" class="oval"/>
+  <text x="1300" y="333" text-anchor="middle" class="use">View image-backed observations and recent history</text>
+  <ellipse cx="1300" cy="415" rx="540" ry="40" class="oval"/>
+  <text x="1300" y="423" text-anchor="middle" class="use">Review environmental and camera status</text>
+  <ellipse cx="1300" cy="505" rx="540" ry="40" class="oval"/>
+  <text x="1300" y="513" text-anchor="middle" class="use">Submit an image for mushroom detection</text>
+  <ellipse cx="1300" cy="595" rx="540" ry="40" class="oval"/>
+  <text x="1300" y="603" text-anchor="middle" class="use">Submit an image for contamination screening</text>
+
+  <!-- Dataset annotator -->
+  <circle cx="240" cy="830" r="30" fill="none" stroke="#17304c" stroke-width="4"/>
+  <path d="M240 860 V960 M190 895 H290 M240 960 L200 1015 M240 960 L280 1015" class="line"/>
+  <text x="240" y="1058" text-anchor="middle" class="actor">Dataset annotator</text>
+  <path d="M290 910 H480 M480 760 V1060" class="line"/>
+  <text x="650" y="720" class="role">CURATE AND VALIDATE DATA</text>
+  <path d="M480 775 H760 M480 865 H760 M480 955 H760 M480 1045 H760" class="line"/>
+  <ellipse cx="1300" cy="775" rx="540" ry="40" class="oval"/>
+  <text x="1300" y="783" text-anchor="middle" class="use">Inspect or import an image dataset</text>
+  <ellipse cx="1300" cy="865" rx="540" ry="40" class="oval"/>
+  <text x="1300" y="873" text-anchor="middle" class="use">Draw, edit, and review bounding boxes</text>
+  <ellipse cx="1300" cy="955" rx="540" ry="40" class="oval"/>
+  <text x="1300" y="963" text-anchor="middle" class="use">Set explicit review status and reviewer notes</text>
+  <ellipse cx="1300" cy="1045" rx="540" ry="40" class="oval"/>
+  <text x="1300" y="1053" text-anchor="middle" class="use">Validate and export reviewed YOLO data</text>
+
+  <!-- Model developer -->
+  <circle cx="240" cy="1225" r="30" fill="none" stroke="#17304c" stroke-width="4"/>
+  <path d="M240 1255 V1345 M190 1290 H290 M240 1345 L200 1390 M240 1345 L280 1390" class="line"/>
+  <text x="240" y="1445" text-anchor="middle" class="actor">Model developer</text>
+  <path d="M290 1290 H480 M480 1195 V1385" class="line"/>
+  <text x="650" y="1160" class="role">EXPERIMENT</text>
+  <path d="M480 1220 H760 M480 1310 H760 M480 1400 H760" class="line"/>
+  <ellipse cx="1300" cy="1220" rx="540" ry="40" class="oval"/>
+  <text x="1300" y="1228" text-anchor="middle" class="use">Prepare task-specific training data and splits</text>
+  <ellipse cx="1300" cy="1310" rx="540" ry="40" class="oval"/>
+  <text x="1300" y="1318" text-anchor="middle" class="use">Train and evaluate an isolated candidate model</text>
+  <ellipse cx="1300" cy="1400" rx="540" ry="40" class="oval"/>
+  <text x="1300" y="1408" text-anchor="middle" class="use">Review evidence before any promotion decision</text>
+</svg>

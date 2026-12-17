@@ -1,0 +1,7 @@
+INCOMPLETE CANDIDATE — DO NOT PROMOTE OR USE FOR EVALUATION.
+
+Training was interrupted at the user's request on 2026-09-30. The directory
+contains a partial best_model.pt checkpoint and dataset_validation.json, but
+does not contain the final classes.json or metrics.json. The partial checkpoint
+is preserved for audit only. Start a fresh candidate run after the user
+resumes; do not treat this checkpoint as a completed model.

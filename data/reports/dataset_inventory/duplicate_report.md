@@ -1,0 +1,353 @@
+# Dataset duplicate report
+
+Raw archives and existing project files were not modified or deleted.
+
+## Exact duplicates within each external archive
+
+### Mushroom Image Dataset (Bangladesh, 2024)
+
+- Extra exact image copies within archive: **17** (15 SHA-256 groups).
+- Exact SHA-256 groups shared with project data: **0**.
+- Within-archive dHash near-duplicate pairs at distance <= 4: **123**.
+
+- `18a0af0a096d7c533b80376165ba055ca545eba54769d0eb1231e44638e0be2c`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_083950.jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_083950-1.jpg`
+- `1f2756290566ec0e9e28e4659334cb9558ef962d98c26eb927abbf55cee82f21`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/Golden Oyster Mushroom /IMG20241205090703(1).jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/Golden Oyster Mushroom /IMG20241205090703.jpg`
+- `2c0ed392951a5d8ea9243e6c6552998058400d68586198ddb35f10fe2ee329a4`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/Button Mushroom /20241207_091337.jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/Button Mushroom /20241207_091337-1.jpg`
+- `2f57db51dfb7fc5cdb172b065bb5c85cf3ac72bd743545428a10c6ea3a10783f`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_084514.jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_084514-1.jpg`
+- `511b978a95d7b6a82d00f66033252c48b2f9fc2f273ab203f1d032e543351aee`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /IMG_20241207_085631-1.jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /IMG_20241207_085631-3.jpg`
+- `5ee14313910f8a837d3f9bd624f2ff9a383d88f5836fb90e1aae6ac3d1dab16a`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_083929.jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_083929-1.jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_083929-2.jpg`
+- `5f680d083ea87fadf8ca1c5c72c9a81e26310f1ef5851236614cbf4ac5250016`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_083902.jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_083902-1.jpg`
+- `72f50db4497096b40e4a2f6517b5af5e1107569e2cfe71ca9565382f617dade9`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/Button Mushroom /20241207_091331.jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/Button Mushroom /20241207_091331-1.jpg`
+- `896b8369258bf9c90af1c7ef7d9a5cef25a3144889a692a345df1b6a74c2b3b7`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_083900.jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_083900-1.jpg`
+- `9b58c87b7274fbc669ac0bcd367784c14daeda62d1497adee3570e9cd46ecce9`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_083953.jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_083953-1.jpg`
+- `ad7c608c1d75369e04a1ff773503bc1c9f13a9fb71eeef32ca3858b455b91e75`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_083707.jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_083707-1.jpg`
+- `b2e333728fc72ee00dfe8c385e0a18014483c8fe4e77e868ede49d79cf465de5`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_083926-1.jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_083926.jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /20241207_083926-2.jpg`
+- `bf14cba4d0b454dc459e997bd4050f9db8ae70d8edb9cea053266016714c20e4`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/Button Mushroom /IMG20241205092028-1.jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/Button Mushroom /IMG20241205092028.jpg`
+- `cbc963aef80dd9ccca774ac50598001dac1a7537d9c1d027b896da95a5ffa0c4`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/Button Mushroom /IMG20241205091932.jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/Button Mushroom /IMG20241205091932-1.jpg`
+- `e9b3129a7d0cb7d48e510511c9f6b95807908bd633c1e2b1c6b0d6cd1058716c`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /IMG_20241207_085207.jpg`
+  - `Mushroom Image Dataset (Bangladesh, 2024)/White oyster /IMG_20241207_085207-1.jpg`
+
+### Mushroom Disease Dataset (Healthy, Single Infected
+
+- Extra exact image copies within archive: **35** (35 SHA-256 groups).
+- Exact SHA-256 groups shared with project data: **43**.
+- Within-archive dHash near-duplicate pairs at distance <= 4: **38**.
+
+- `015215b674a609e90d18156273509c1d34fb5e64aa7c782aa1efcc977de65cc7`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3479 3.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3479.jpg`
+- `0aaff56acc54b13261b9e9eeab33501e148f7b1f15239d9e12419049105a0dbc`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3445 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3445 3.jpg`
+- `0bc35ff3015d616bd7b2c672d194c41433dccde0949554b8d2ff7a05e42b8235`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3475 3.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3475.jpg`
+- `1a8b80e5e64527b61385bcf8e534892d07d2c1b22372dc79eab84fd763dcb9f8`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3448 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3448 3.jpg`
+- `2289c8d6e72482bb101b8fd4a79fe10113fc29434e9b16a3529e922b8cbb228b`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3457 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3457 3.jpg`
+- `26462f4a38f6945e7bd7d432394527e93b21184221f0a4d0da79170e38a379d4`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3447 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3447 3.jpg`
+- `2773c24c0a8ee7862c5382c822f043792a9931253c6712c834c092d1d13ff475`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3453 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3453 3.jpg`
+- `2807c0ce80bbebb910114f74071a1b15b247f6af1a4572d48059e2bc8cdaa4f7`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3462 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3462 3.jpg`
+- `2aa9bf53b1c5d7bc41190a0598525595c19f6b7c9717a8f68f139a9db9c483e8`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3465 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3465.jpg`
+- `2c82efb5bb284ca6a8e7c2db3839beb1f0edbb6b5e5ed0d1a897d13d47026b71`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3478 3.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3478.jpg`
+- `2cc5074098e2640e2e6084f3f77aec7c381e37c1a970059e90d291f9ca4c64b7`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3464 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3464 3.jpg`
+- `2eb03bb76955227299c9b0f20c24737ecc73343e0cf71442fe4ba03c33c6e341`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3471 3.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3471.jpg`
+- `459a3eae0da31518f86d29b90790f91be81b7d93ea3353344019b1574634dc06`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3463 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3463 3.jpg`
+- `47c2276f12270f14db9f32211e71cb6860b180676bfb82b312c7f5451147f53e`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3467 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3467.jpg`
+- `48b23680344fb4691928957454d26ce74ab5e55d4a4a60f268e1c61bc0a58f5f`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3474 3.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3474.jpg`
+- `4920bdcb0364992630818b39508c3d81078cc7b0981634d1bc9360377851a609`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3476 3.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3476.jpg`
+- `54426ca1dbc8c7d96ba213ab4a4202be09fe9183df41e536af50761b96acc2d5`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3449 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3449 3.jpg`
+- `5f7477efb4cacafa2e05781069054b2ba8d5c6bc2a1f7239622897ca0eec7dad`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3459 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3459 3.jpg`
+- `6abe26497ed7f56a4937cf9e0cdf9a9d66ae916d0dad8725bc30f57d762d1cdf`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3472 3.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3472.jpg`
+- `6c708bb4f274d125ec58b6a7068871dda10e58b79b6299850a390451c7f48643`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3454 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3454 3.jpg`
+- `747ef7ba278827fdb1278c9228d06ff51b434df89ddd02716cb54c326a648172`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3469 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3469.jpg`
+- `7771011a16524cfc339bf27960e99c6eabfe2e66144f44110581ca51d5a7028c`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3470 3.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3470.jpg`
+- `863119fc289375f8efab8626349a1706a1c5d56b0effdac32cbbe1fb538702de`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3468 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3468.jpg`
+- `8a24fc3796f7cf13d110021c7d5f29a955f09bb968d87d3e9247116b4979f479`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3460 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3460 3.jpg`
+- `8cd193f06b798c0297a1d8e576a8c62d3a746b33b1cfeeb9040da2c725b85c2d`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3450 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3450 3.jpg`
+- `92762dc06a777dac4c893821fff6a2b7e8a2b3c70e23c4d68d3220d23abb48e2`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3473 3.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3473.jpg`
+- `94b676982a5ace37394550ec5fc95062082c146b3f73eeee756f5469b000e2e4`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3461 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3461 3.jpg`
+- `96659d0aa1e76d84b96a2d641fd54db8298053c5109518746714f0287b81a8c0`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3446 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3446 3.jpg`
+- `a39b87bcb83f6e0a6221695804a259ba2d3fff0655cffa9e3dbe86588c4d6fa5`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3466 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3466.jpg`
+- `abcb440eb9d1dc727f9ba330b38aad7cc0ff6e8036222a15995c7a1551cab0ef`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3452 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3452 3.jpg`
+- `b6a642593f52aeef57cdd2f0e5c2ee22611daa0e63a5c76ca248be1227affa1d`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3458 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3458 3.jpg`
+- `e1065ae9a78101abf1924f0666a1bad7c47a39a73aace8b435091a4eb98f093a`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3451 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Single_Infected/IMG_3451 3.jpg`
+- `e85b335a666e79bbc14434c117ab8b0b7564e10e9c9813f19a07f7458f4286be`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3477 3.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3477.jpg`
+- `ea6caa03183209644fdbd1609b9c29441675fc852a8e4cda216bd3952ecde89d`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3456 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3456 3.jpg`
+- `f89545a3f8e451e5b8cd0aedc4db77caf59692660b8803eb3413f367b04e5d76`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3455 2.jpg`
+  - `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3455 3.jpg`
+- Shared with project data `0915c6421de8e56782d3c7ac23af37349e0c75db66f9226885cb3ca6212b231c`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3423.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3423.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3423.jpg`
+- Shared with project data `091af03108eaa2a00d8609328e44c1ff5ea50c8e37b989eff4ce0b519746e64d`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3101.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3101.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3101.jpg`
+- Shared with project data `11d389aeaff1255ff7882a7c1a6ec55174459521447a22109582ac578d145846`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3401.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\mixed_infected\IMG_3401.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\mixed_infected\IMG_3401.jpg`
+- Shared with project data `193ed0be4d1681adfe01f3a81b5e69d9ed4afee78f32ce076701f467fa212385`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3326 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3326 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\val\healthy\IMG_3326 2.jpg`
+- Shared with project data `1a6fc807abcc92a26dbca65f9c3463f2c39d281e94985c8cab92281dc7db0764`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3377.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3377.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3377.jpg`
+- Shared with project data `1bf3a156bda62f15a242a25ec52f24d3b9d3b2b8fd856cd93151cc2566c33985`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3376.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3376.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\test\healthy\IMG_3376.jpg`
+- Shared with project data `2283d132291b5c28d47ace9814404dded13452969a799bdfc1610e9206cccf2d`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3360.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\mixed_infected\IMG_3360.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\val\mixed_infected\IMG_3360.jpg`
+- Shared with project data `259b097d57843e270283bcdd351982c90ef8b3eae974ddde4eb2579fe6311e94`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3412.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\mixed_infected\IMG_3412.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\mixed_infected\IMG_3412.jpg`
+- Shared with project data `2cd98832fe1ec29484d18d38042b70fb391379ff0145e65efe6aad1b91f1e496`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3438 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\mixed_infected\IMG_3438 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\mixed_infected\IMG_3438 2.jpg`
+- Shared with project data `2e17d9eda6fd49dfff82dc981919801d36840112dc4ecfc38bb143760103f71b`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3215 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3215 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3215 2.jpg`
+- Shared with project data `472e6eee0fcb3b2a21ddb67d0d0a76abb2939e2591e38049f2bbf88d5032ae3e`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3441 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\mixed_infected\IMG_3441 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\mixed_infected\IMG_3441 2.jpg`
+- Shared with project data `4f425d7220ec49ca23361c21a6d30d88391c327f9e045dcae8ecedebec8f43fd`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3158 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3158 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\val\healthy\IMG_3158 2.jpg`
+- Shared with project data `4f55939677b38f1c19e7eb9a17db874369a53ac2294fa4361980882c98371275`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3383.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3383.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3383.jpg`
+- Shared with project data `51e1f7a961b4d90c4b0bc3c8c32cd1ec9bc163757f70afc19caafb712e95ff4e`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3181 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3181 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\test\healthy\IMG_3181 2.jpg`
+- Shared with project data `60e2e419a4fcdd33409b00f1390ef4aa66e5a13f7568c1fb42cf5e674c2cf785`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3404.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3404.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\test\healthy\IMG_3404.jpg`
+- Shared with project data `62fcd2e871332b112728118d2c7590d34df83ca53bed05dbf1d570d42f1e322e`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3329 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3329 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3329 2.jpg`
+- Shared with project data `746504a1756af1cfa3ae5fa7d844daa52c74dbcccb9399e2c5b9bc48498c7ab5`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3110.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3110.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\test\healthy\IMG_3110.jpg`
+- Shared with project data `77e344c082174b4038a29efa7a0fdf67fa6e533691f88c9f23efe61a6f2a845f`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3187 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3187 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3187 2.jpg`
+- Shared with project data `8354aab1d97f7e58d5640a9cd2690c6a5b941523ad5f6b314102eef8c5246d03`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3380.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3380.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\val\healthy\IMG_3380.jpg`
+- Shared with project data `83617eef3567e8eee192c391ce68aa937ff94fbf7d4a6349d8b6c5be6a923725`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3405.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3405.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3405.jpg`
+- Shared with project data `8d2578d781a859dd3a173888569446aeb7a075fe77e6c6582d57aa50bbe0a5fa`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3384.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3384.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3384.jpg`
+- Shared with project data `931c4bcc16b5447389de390a7e5d3bc892678eb503e58676905c8e68e9f8c9ed`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3416.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\mixed_infected\IMG_3416.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\val\mixed_infected\IMG_3416.jpg`
+- Shared with project data `93a9f59fe5633b758c8b9a0eac17af7e8cbe21b053f3cec3fda90492e7f5e4d8`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3406.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3406.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3406.jpg`
+- Shared with project data `95804889d31536eaeebb5ae9fe4a099cef68cd0972ae4a199c1b4c18634f9264`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3102.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3102.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3102.jpg`
+- Shared with project data `a7a241580b7991895d207d44df54b964c44d8a68924294aacda0780d1a69bb9b`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3150 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3150 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\test\healthy\IMG_3150 2.jpg`
+- Shared with project data `b2e427ec08f40e52743572710a6e6c022dfed8cf39ce675f3a65be30232e357a`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3342.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\mixed_infected\IMG_3342.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\mixed_infected\IMG_3342.jpg`
+- Shared with project data `b2e7ef0b757f24eb01609eeafa4a2b6e11f38669712f84b960badae5f66914d0`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3428 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3428 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3428 2.jpg`
+- Shared with project data `b4badcc98c3ba4fb18007dcd41741b5700461dd2472ed8a342fb7715bf4981a2`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3190 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3190 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3190 2.jpg`
+- Shared with project data `bbc30e62774c2222edfd0fe4235bad2122093857505797fccd24da703984498e`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3343.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\mixed_infected\IMG_3343.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\val\mixed_infected\IMG_3343.jpg`
+- Shared with project data `c4c02ff0141533ab8629c366f0a0bf682ef4995e4350357c512c76212457c4ed`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3414.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\mixed_infected\IMG_3414.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\mixed_infected\IMG_3414.jpg`
+- Shared with project data `c693fd3423bad9e681b04b9fad2e26e3f42ab91a26995e9bc8a8270a0c164c59`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3098.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3098.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\val\healthy\IMG_3098.jpg`
+- Shared with project data `c8bba74652fac8f878b9420dbee7228b215a8d071463d7fc89b5f7e93239917c`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3129.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\mixed_infected\IMG_3129.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\mixed_infected\IMG_3129.jpg`
+- Shared with project data `d78654ebce7e18d52491d1493777f52ccf732ce8557fd7a45cfcf3e15b01c5dd`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3437 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\mixed_infected\IMG_3437 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\mixed_infected\IMG_3437 2.jpg`
+- Shared with project data `d9548c7fab97f4c151c9770e901bf457e26063c952288e132cac043ded9db64d`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3216 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3216 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\val\healthy\IMG_3216 2.jpg`
+- Shared with project data `db18c06cf8f7e08231104a12e83eed69110b8859d755ea38f5991cc3e1090231`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3402.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\mixed_infected\IMG_3402.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\val\mixed_infected\IMG_3402.jpg`
+- Shared with project data `de34f8cbcf0febb52024ac6ea20b20702109fa7fdb8f709aab4654390f631bd2`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3427 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3427 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3427 2.jpg`
+- Shared with project data `e65d99abfa60960466ea82b11d56a258af69fe62a07e71dd52b0a502052a594b`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3417.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\mixed_infected\IMG_3417.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\mixed_infected\IMG_3417.jpg`
+- Shared with project data `e6606ee1a319d1f50fb067ea972ba3e7ecf79d01dfb328027a8a0980c8e9a083`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3372.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3372.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\val\healthy\IMG_3372.jpg`
+- Shared with project data `e74b749034843fded1e5457a6f728de7afc86b8533f0db9ff2378cebecc95c26`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Mixed_Infected/IMG_3440 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\mixed_infected\IMG_3440 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\val\mixed_infected\IMG_3440 2.jpg`
+- Shared with project data `eba7ee1d28da8a7767f44c31f3593030cf1f2f4f23a90ccc56e2cc674b7be192`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3199 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3199 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3199 2.jpg`
+- Shared with project data `ecc588416cf6a7da6e6c038e3da8a3b02c64142895448f1f54576690c024e8e8`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3382.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3382.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3382.jpg`
+- Shared with project data `ef3bd0b9c3468bd8b7f0ebdeba07d5b2723c26b137c7582f23f22d6b70c781dd`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3379.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3379.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\val\healthy\IMG_3379.jpg`
+- Shared with project data `fe3412b9425ce37e60c94b61b6ca400c366e76b653c92eeae0af0225ef5abafd`
+  - archive: `Mushroom Disease Dataset (Healthy, Single Infected/Mushroom Disease Dataset (Healthy, Single infected & Mixed infected )/Healthy/IMG_3175 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_source\healthy\IMG_3175 2.jpg`
+  - project: `D:\mushroom-farm-ai\data\mushroom_disease_classification\train\healthy\IMG_3175 2.jpg`
+
+## Exact duplicates across newly inspected archives
+
+Found **0** cross-archive exact duplicate hash group(s).
+
+- None found.
+
+## Leakage and interpretation
+
+Per-split duplicate and near-duplicate findings for existing project datasets are in `existing_health_dataset_validation.json`, `existing_oyster_yolo_validation.json`, and `existing_contamination_validation.json`. The Bangladesh candidate's source groups are kept together in its split manifests. Cross-project near-duplicate comparison was not performed; filename matches alone are not treated as proof of duplication.

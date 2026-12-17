@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.env.local
+firebase_credentials.json
+*credentials*.json
+*.pem
+*.key
+*_service_account.json
+
+# Data & models (large / runtime-generated)
+data/*
+!data/.gitkeep
+!data/**/.gitkeep
+data/captured_images/*
+!data/captured_images/.gitkeep
+data/sensor_logs/*
+!data/sensor_logs/.gitkeep
+data/supabase/*
+data/annotated_observations/*
+data/classification_source/*
+!data/classification_source/**/.gitkeep
+data/classification/*
+!data/classification/**/.gitkeep
+data/annotated_observations/
+data/supabase/
+data/dataset_manager/
+data/contamination_*
+data/oyster_source/
+ai_models/datasets/raw/*
+ai_models/datasets/annotated/*
+ai_models/datasets/processed/*
+!ai_models/datasets/**/.gitkeep
+ai_models/yolov11/weights/*.pt
+ai_models/classifier/*.pt
+Annotated Oyster Mushroom Images/
+*.h5
+*.onnx
+
+# Database
+*.db
+*.sqlite3
+
+# Logs and temporary output
+*.log
+~$*
+logs/
+tmp/
+temp/
+runs/
+output/
+reports/
+!data/reports/
+!data/reports/**
+
+# Flutter
+mobile_app/flutter/build/
+mobile_app/flutter/.dart_tool/
+mobile_app/flutter/.flutter-plugins
+mobile_app/flutter/.flutter-plugins-dependencies
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+Grovan Vision AI dissertation formatting specification
+Reference: supplied sriram_final_docx.docx (format and structure only).
+Measured reference layout: 8.5 x 11 in (US Letter); three Word sections; top/bottom margins 1.0 in; left 1.5 in; right 1.0 in; header/footer distance 0.5 in; single black page border.
+Typography: Times New Roman body 12 pt; justified body copy; 1.5 line spacing; first-line indent approximately 0.3 in. Heading 1: 14 pt bold, blue #365F91, centered, 24 pt before. Heading 2: 13 pt bold, blue #4F81BD, 10 pt before. Heading 3: 12 pt bold, blue #4F81BD.
+Captions: Times New Roman 9 pt bold, blue #4F81BD, centered.
+Tables: centered, grid borders, light-gray #EDEDED bold header row, Times New Roman 9 pt cell text, repeating header, rows kept together.
+Pagination: cover unnumbered; preliminary matter lower-case Roman; main chapters Arabic starting at 1. Page numbers use Word PAGE fields.
+Indexing: Word TOC and figure/table lists are fields and must be refreshed in Word after content or pagination changes.
+Visual distinction: the supplied VIT logo and screenshots are reused only where already present in project materials; no reference-project content or identity is reproduced.

@@ -1,0 +1,102 @@
+{
+  "status": "candidate evaluated; not selected for promotion",
+  "task": "one-class basic mushroom detection; maturity labels kept separate",
+  "dataset": "data/prepared/oyster_detection_candidate_v1",
+  "training_configuration": {
+    "epochs": 10,
+    "image_size": 512,
+    "batch_size": 1,
+    "workers": 0,
+    "device": "0",
+    "seed": 42
+  },
+  "baseline": {
+    "checkpoint": "D:\\mushroom-farm-ai\\ai_models\\yolov11\\runs\\mushroom_detector_gpu\\weights\\best.pt",
+    "training_overlap": "NOT MEASURED; historical training data path is absent; source overlap cannot be ruled out",
+    "validation": {
+      "precision": 0.7573325524690078,
+      "recall": 0.7034739932290182,
+      "map50": 0.7900398709383729,
+      "map50_95": 0.441842302263354,
+      "per_class": {
+        "mushroom": {
+          "precision": 0.7573325524690078,
+          "recall": 0.7034739932290182,
+          "map50_95": 0.441842302263354,
+          "ap50": 0.7900398709383729
+        }
+      }
+    },
+    "test": {
+      "precision": 0.7966284574429859,
+      "recall": 0.7403685092127303,
+      "map50": 0.8104199373258562,
+      "map50_95": 0.4775617144280804,
+      "per_class": {
+        "mushroom": {
+          "precision": 0.7966284574429859,
+          "recall": 0.7403685092127303,
+          "map50_95": 0.4775617144280804,
+          "ap50": 0.8104199373258562
+        }
+      }
+    }
+  },
+  "candidate": {
+    "checkpoint": "D:\\mushroom-farm-ai\\ai_models\\candidates\\oyster_detection_mushroom_candidate_20260930_152034_581934\\weights\\best.pt",
+    "initialization": "ai_models\\yolov11\\runs\\mushroom_detector_gpu\\weights\\best.pt",
+    "dataset_sha256": "aaea58ad23656b61e6de1949e7a51f2851a1c1a0166e4fd7824ece60ecae9c69",
+    "validation": {
+      "precision": 0.7073787661943401,
+      "recall": 0.6776610783520816,
+      "map50": 0.7369884103202534,
+      "map50_95": 0.3970893303400209,
+      "per_class_map50_95": [
+        0.3970893303400209
+      ]
+    },
+    "test": {
+      "precision": 0.8023411312935255,
+      "recall": 0.6440536013400335,
+      "map50": 0.7495801109012259,
+      "map50_95": 0.4146704242698874,
+      "per_class_map50_95": [
+        0.4146704242698874
+      ]
+    },
+    "production_checkpoint_modified": false
+  },
+  "same_test_set_unmatched_box_diagnostics": {
+    "thresholds": {
+      "prediction_confidence": 0.25,
+      "match_iou": 0.5,
+      "image_size": 640
+    },
+    "baseline": {
+      "images": 84,
+      "ground_truth": 1194,
+      "true_positives": 840,
+      "false_positive_count": 183,
+      "false_negative_count": 354,
+      "precision_at_configured_confidence": 0.8211143695014663,
+      "recall_at_configured_confidence": 0.7035175879396985,
+      "warning": "Unmatched detections are relative to source annotations, not visually verified errors."
+    },
+    "candidate": {
+      "images": 84,
+      "ground_truth": 1194,
+      "true_positives": 779,
+      "false_positive_count": 182,
+      "false_negative_count": 415,
+      "precision_at_configured_confidence": 0.8106139438085328,
+      "recall_at_configured_confidence": 0.652428810720268,
+      "warning": "Unmatched detections are relative to source annotations, not visually verified errors."
+    },
+    "interpretation": "Unmatched predictions are relative to source annotations, not manually confirmed false detections."
+  },
+  "farm_metrics": "NOT MEASURED",
+  "hard_negative_category_analysis": "NOT MEASURED; no empty/background scenes, and labeled examples are all indoor grow-bag rows.",
+  "historical_847x705_4_detection_83_63_percent_baseline": "UNVERIFIED and not used",
+  "selection_reason": "Candidate test mAP50 and mAP50-95 are below the read-only production-baseline measurements; candidate recall is also lower. Dataset/initialization overlap is not ruled out, and farm/hard-negative evidence is absent.",
+  "production_thresholds_or_application_behavior_modified": false
+}

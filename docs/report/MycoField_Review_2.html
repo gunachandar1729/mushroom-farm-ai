@@ -1,0 +1,1060 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MycoField — MSc AI &amp; ML Project Review 2</title>
+  <style>
+    :root { color: #17251d; background: #fff; font-family: Arial, Helvetica, sans-serif; }
+    * { box-sizing: border-box; }
+    body { max-width: 8.3in; margin: 0 auto; padding: .55in .62in; font-size: 10.5pt; line-height: 1.42; }
+    h1, h2, h3, h4 { color: #174a36; line-height: 1.2; page-break-after: avoid; }
+    h1 { font-size: 23pt; text-align: center; margin: .12in 0; }
+    h2 { font-size: 16pt; margin: .28in 0 .11in; border-bottom: 1px solid #9db6a5; padding-bottom: 4px; }
+    h3 { font-size: 12pt; margin: .16in 0 .07in; }
+    p { margin: 0 0 .11in; text-align: justify; }
+    ul, ol { margin: .04in 0 .14in .28in; padding: 0; }
+    li { margin: 0 0 .035in; }
+    table { width: 100%; border-collapse: collapse; margin: .09in 0 .16in; font-size: 8.7pt; page-break-inside: auto; }
+    thead { display: table-header-group; }
+    tr { page-break-inside: avoid; }
+    th, td { border: 1px solid #9cad9f; padding: 5px 6px; vertical-align: top; text-align: left; }
+    th { color: #173e2d; background: #e9f1eb; }
+    code, pre { font-family: Consolas, "Courier New", monospace; }
+    code { font-size: 8.8pt; overflow-wrap: anywhere; }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #f1f4f2; border-left: 3px solid #4c8066; padding: .1in .13in; font-size: 8.3pt; line-height: 1.33; page-break-inside: avoid; }
+    a { color: #155f46; overflow-wrap: anywhere; }
+    .cover { min-height: 9.3in; display: flex; flex-direction: column; justify-content: space-between; text-align: center; page-break-after: always; }
+    .cover-top { text-transform: uppercase; letter-spacing: .03em; font-size: 10pt; }
+    .cover-title { margin: .55in 0; }
+    .cover-title h1 { font-size: 25pt; line-height: 1.25; }
+    .subtitle { color: #344b3d; font-size: 14pt; }
+    .cover-meta { width: 82%; margin: 0 auto .45in; text-align: left; }
+    .cover-meta p { text-align: left; margin: 0 0 .11in; }
+    .blank { display: inline-block; min-width: 2.9in; border-bottom: 1px solid #526358; }
+    .note { border-left: 3px solid #4c8066; background: #f1f6f2; padding: .1in .14in; margin: .1in 0 .16in; }
+    .warning { border: 1px solid #c89946; background: #fff8e9; padding: .1in .14in; margin: .1in 0 .16in; }
+    .small { font-size: 8.5pt; }
+    .center { text-align: center; }
+    .page-break { page-break-before: always; }
+    .diagram { border: 1px solid #b3c1b6; padding: .09in; margin: .1in 0 .12in; text-align: center; page-break-inside: avoid; }
+    .flow { display: inline-block; border: 1px solid #315b46; background: #eef5ef; padding: .07in .1in; margin: .04in; border-radius: 5px; }
+    .future { border: 1px dashed #9a6b22; background: #fff8e9; }
+    .placeholder { min-height: 1.65in; border: 1px dashed #73877a; background: #f8faf8; display: flex; align-items: center; justify-content: center; text-align: center; padding: .15in; color: #405a49; font-weight: bold; margin: .08in 0; }
+    .caption { text-align: center; font-size: 8.5pt; margin: 0 0 .17in; }
+    .status-done { color: #17623e; font-weight: bold; }
+    .status-evaluated { color: #174a36; font-weight: bold; }
+    .status-pending { color: #9a5b08; font-weight: bold; }
+    .references li { margin-bottom: .1in; overflow-wrap: anywhere; }
+    @page {
+      size: Letter;
+      margin: .62in;
+      @top-right {
+        content: "MycoField | MSc AI & ML Project Review 2";
+        color: #5a645c;
+        font: 8pt Arial, sans-serif;
+      }
+      @bottom-right {
+        content: "Page " counter(page);
+        color: #5a645c;
+        font: 8pt Arial, sans-serif;
+      }
+    }
+    @page:first {
+      @top-right { content: none; }
+      @bottom-right { content: none; }
+    }
+    @media print { body { max-width: none; padding: 0; } a { color: inherit; text-decoration: none; } }
+    @media screen { body { box-shadow: 0 0 14px #d8ded9; margin-top: 24px; margin-bottom: 24px; } }
+  </style>
+</head>
+<body>
+  <section class="cover">
+    <div class="cover-top">
+      <p class="center">College / Institution: <span class="blank">____________________________</span></p>
+      <p class="center">Department / Programme: <span class="blank">____________________________</span></p>
+      <p class="center">Semester / Academic Year: <span class="blank">____________________________</span></p>
+    </div>
+    <div class="cover-title">
+      <div class="subtitle">MSc AI &amp; ML — DISSERTATION / PROJECT REVIEW 2</div>
+      <h1>AI-Based Smart Mushroom Farm Monitoring, Mushroom Detection and Contamination Screening Using Computer Vision and IoT</h1>
+      <p class="subtitle">MycoField</p>
+    </div>
+    <div class="cover-meta">
+      <p><strong>Student Name:</strong> <span class="blank">____________________________</span></p>
+      <p><strong>Register Number:</strong> <span class="blank">____________________________</span></p>
+      <p><strong>Course / Project Code:</strong> <span class="blank">____________________________</span></p>
+      <p><strong>Project Guide:</strong> <span class="blank">____________________________</span></p>
+      <p><strong>Review Date:</strong> <span class="blank">____________________________</span></p>
+    </div>
+    <div class="small center">Prepared from the MycoField project repository and verified project-team deployment details.</div>
+  </section>
+
+  <h2>Abstract</h2>
+  <p>
+    Mushroom cultivation requires regular observation of crop condition,
+    growing bags, and environmental readings. Manual inspection can be
+    repetitive and difficult to standardize across many images. MycoField is a
+    computer-vision and farm-monitoring proof of concept (POC) that combines a
+    web dashboard, FastAPI services, configured YOLO-based image analysis, and
+    a separate dataset-annotation workflow. The team's deployed setup uses an
+    ESP32-CAM and DHT22 sensor, with Supabase for farm images and records; the
+    checked-in backend includes Supabase read paths, but not the device
+    firmware or device-side write client.
+  </p>
+  <p>
+    The current POC provides mushroom detection on uploaded images and
+    contamination-region screening as separate detection tasks. A YOLO11n
+    mushroom detector and a support detector are combined by the current
+    inference pipeline; the contamination detector uses a 0.50 confidence
+    threshold. A manual annotation workspace supports image inspection,
+    bounding-box creation and correction, split assignment, validation, and
+    YOLO-format export. Existing production checkpoints remain configured for
+    inference. Newer mushroom and contamination candidates were evaluated but
+    not promoted. Their dataset-split results do not establish independent
+    real-farm performance. A diagnostic of a supplied image found no
+    contamination detection at the production threshold; the model produced
+    only low-confidence boxes at a much lower diagnostic threshold.
+    A preliminary review of 24 candidate annotations left every semantic
+    decision uncertain, reinforcing the need to define the target and verify
+    negative examples before changing model settings. Future work may add fixed-camera, day-by-day image
+    collection and longitudinal growth-stage analysis; those CCTV and
+    growth-analysis capabilities have not been implemented or evaluated.
+  </p>
+  <p><strong>Keywords:</strong> Mushroom Monitoring, Computer Vision, YOLO,
+    Contamination Detection, IoT, Deep Learning, Mushroom Detection, Smart
+    Agriculture, Growth Monitoring.</p>
+
+  <h2>1. Introduction</h2>
+  <p>
+    Mushroom cultivation depends on appropriate growing conditions and timely
+    identification of visible changes in the crop and cultivation environment.
+    Growers commonly rely on periodic visual inspection and environmental
+    monitoring. Manual observation remains important, but image review can be
+    repetitive, subjective, and difficult to compare consistently over time.
+    Environmental readings and image records may also be stored and viewed in
+    separate systems.
+  </p>
+  <p>
+    Computer vision provides methods for locating visual objects and regions
+    in images. Object detectors predict image regions, classes, and confidence
+    scores; these outputs are not biological diagnoses and depend on training
+    data, annotation quality, image conditions, and evaluation design.
+    Internet-of-Things (IoT) devices can collect images or environmental
+    readings and make them available to monitoring software. A unified
+    dashboard can bring these data and model outputs into one review workflow
+    while leaving interpretation and action with the user.
+  </p>
+  <p>
+    MycoField is a POC for this direction. Its current implementation focuses
+    on mushroom detection, image-based contamination screening, a web
+    dashboard, FastAPI inference routes, and manual dataset annotation. The
+    team reports using an ESP32-CAM and DHT22 in the deployed farm setup, with
+    Supabase storing farm records/images. Longitudinal image tracking from a
+    fixed CCTV camera remains a future research direction, not a current
+    feature.
+  </p>
+
+  <h2>2. Problem Statement</h2>
+  <p>
+    Current mushroom-farm observation relies substantially on human inspection
+    of images, growing bags, and environmental readings. Identifying mushroom
+    locations and visually abnormal or potentially contaminated regions can be
+    time-consuming. It is also difficult to build consistent historical
+    comparisons when images, sensor readings, and annotations are not organized
+    in a common review workflow. Model-development adds further challenges:
+    object labels must be correct, data splits must avoid duplicate leakage,
+    and source-dataset scores must not be mistaken for farm performance.
+  </p>
+  <p>
+    MycoField addresses part of this problem by providing a web application
+    with uploaded-image analysis and a manually reviewed dataset workflow. The
+    current POC can return mushroom and contamination-region detection outputs
+    for an image. It does not yet provide validated continuous CCTV tracking,
+    mushroom growth trajectories, harvest-readiness prediction, or independent
+    farm-performance evidence. These remain research and deployment tasks.
+  </p>
+
+  <h2>3. Objectives</h2>
+  <ul>
+    <li>Develop a web-based mushroom monitoring POC around computer vision and
+      farm image/sensor records.</li>
+    <li>Detect visible mushrooms in uploaded images using the configured
+      YOLO-based inference workflow.</li>
+    <li>Screen uploaded images for visible contamination-labelled regions with
+      a separate detector; do not equate this with the health classifier.</li>
+    <li>Provide an interactive dashboard and FastAPI endpoints for image
+      analysis and result presentation.</li>
+    <li>Support manual creation, correction, review, validation, and YOLO
+      export of project annotations.</li>
+    <li>Describe the team's ESP32-CAM, DHT22, and Supabase farm setup while
+      identifying device-side implementation details that are external to
+      this repository.</li>
+    <li>Plan future fixed-camera longitudinal image collection and evaluate
+      growth tracking, stage estimation, size/count tracking, and
+      harvest-readiness analysis only after suitable farm data are collected.</li>
+    <li>Improve detector reliability using semantically reviewed,
+      duplicate-aware, and farm-representative evaluation data.</li>
+  </ul>
+
+  <h2>4. Scope of the Project</h2>
+  <h3>4.1 Current proof of concept</h3>
+  <ul>
+    <li>Manual image upload and image analysis through the web application.</li>
+    <li>Mushroom detection and a separate contamination-region screening path.</li>
+    <li>FastAPI routes for inference, dashboard data, and local dataset
+      management.</li>
+    <li>Web dashboard visualization of configured image/model outputs and
+      deployed farm records when connected to Supabase.</li>
+    <li>Manual bounding-box annotation, annotation history, split assignment,
+      structural validation, and YOLO export.</li>
+  </ul>
+  <h3>4.2 Future scope (not implemented or evaluated)</h3>
+  <ul>
+    <li>Fixed CCTV installation and automated periodic image capture.</li>
+    <li>Day 1–Day 14 longitudinal image collection for known cultivation bags.</li>
+    <li>Object tracking across dates; growth measurement and stage estimation
+      from bud formation through maturity.</li>
+    <li>Mushroom size/count trajectories, harvest-readiness estimation, and
+      contamination timelines.</li>
+    <li>Environmental correlation using temperature, humidity, and other
+      sensors if available.</li>
+    <li>Independent real-farm validation, retraining, and deployment review.</li>
+  </ul>
+  <div class="warning">
+    <strong>Scope boundary:</strong> camera preview/inference is not
+    longitudinal growth analysis. No Day 1–14 CCTV dataset, trained growth
+    model, yield prediction, or validated real-farm accuracy result is claimed.
+  </div>
+
+  <h2>5. Proposed System</h2>
+  <p>
+    In the current POC, a user submits an image through the web interface.
+    FastAPI validates and decodes the image, invokes the configured
+    mushroom/support detectors and/or contamination detector, applies
+    post-processing, and returns detections and annotated-image data for
+    display. Mushroom detection and contamination screening are separate model
+    tasks. The annotation workspace is a separate local dataset path; reviewed
+    labels are validated before YOLO export and explicit candidate training.
+  </p>
+  <p>
+    The project team reports an ESP32-CAM and DHT22 data-collection setup and
+    Supabase storage for farm images and records. The repository's dashboard
+    contains Supabase REST read paths. The device-side firmware and Supabase
+    write client are not checked into this repository, so their detailed
+    implementation is not represented as source-verified.
+  </p>
+
+  <h2>6. Literature Survey</h2>
+  <p>
+    The works below provide background in object detection, plant/mushroom
+    image classification, agricultural vision, and IoT. Unless noted, they do
+    not evaluate MycoField, its classes, or its farm conditions. The mushroom
+    classification item is explicitly a preprint; it must not be treated as a
+    validated contamination-detection method.
+  </p>
+  <table>
+    <thead><tr>
+      <th>S.No.</th><th>Title / year</th><th>Method or contribution</th>
+      <th>Merits</th><th>Demerits / limitations</th><th>Relevance to MycoField</th>
+    </tr></thead>
+    <tbody>
+      <tr><td>1</td>
+        <td>You Only Look Once: Unified, Real-Time Object Detection (2016) [1]</td>
+        <td>Single-stage object detection predicts classes and bounding boxes
+          in one network evaluation.</td>
+        <td>Introduces an efficient end-to-end detection formulation.</td>
+        <td>Original model is not the MycoField YOLO11 checkpoint and does not
+          establish farm performance.</td>
+        <td>Foundational context for YOLO-style mushroom and contamination
+          detection.</td></tr>
+      <tr><td>2</td>
+        <td>Microsoft COCO: Common Objects in Context (2014) [2]</td>
+        <td>Large-scale object-detection, segmentation, and captioning
+          benchmark.</td>
+        <td>Provides established benchmark/data annotation context.</td>
+        <td>General-purpose COCO classes and imagery are not mushroom-farm
+          validation data.</td>
+        <td>Motivates careful class definitions and detection evaluation.</td></tr>
+      <tr><td>3</td>
+        <td>Object Detection in 20 Years: A Survey (2019) [3]</td>
+        <td>Reviews traditional and deep-learning object-detection methods.</td>
+        <td>Summarizes detector families and common challenges.</td>
+        <td>Broad survey; not specific to cultivation bags or MycoField.</td>
+        <td>Context for selecting object detection rather than treating
+          image-level classification as localization.</td></tr>
+      <tr><td>4</td>
+        <td>Using Deep Learning for Image-Based Plant Disease Detection (2016) [4]</td>
+        <td>Evaluates deep CNNs for image-based plant disease classification
+          using the PlantVillage image collection.</td>
+        <td>Demonstrates automated visual disease classification at scale.</td>
+        <td>Controlled image conditions and plant disease classes differ from
+          mushroom-bag contamination and farm deployment.</td>
+        <td>Supports the need to keep disease classification separate from
+          contamination-region detection.</td></tr>
+      <tr><td>5</td>
+        <td>Deep learning models for plant disease detection and diagnosis (2018) [5]</td>
+        <td>Compares deep-learning architectures for plant disease image
+          classification.</td>
+        <td>Examines multiple models and disease categories.</td>
+        <td>Results are tied to the paper's dataset and do not transfer
+          automatically to mushroom images.</td>
+        <td>Illustrates domain shift and the need for project-specific
+          validation.</td></tr>
+      <tr><td>6</td>
+        <td>A robust deep-learning-based detector for real-time tomato plant
+          diseases and pest recognition (2017) [6]</td>
+        <td>Compares deep object detectors for tomato disease/pest recognition
+          and discusses local/global annotation and augmentation.</td>
+        <td>Addresses localization and complex in-scene crop imagery.</td>
+        <td>Crop, classes, camera conditions, and labels differ from
+          contamination-labelled mushroom bags.</td>
+        <td>Relevant precedent for detector-based agricultural screening,
+          not evidence of MycoField accuracy.</td></tr>
+      <tr><td>7</td>
+        <td>Deep learning in agriculture: A survey (2018) [7]</td>
+        <td>Reviews deep-learning applications including crop, disease, and
+          agricultural image analysis.</td>
+        <td>Maps applications and recurring data/model considerations.</td>
+        <td>Survey-level coverage; its evidence is not an implementation
+          evaluation of this POC.</td>
+        <td>Places mushroom monitoring within agricultural computer vision.</td></tr>
+      <tr><td>8</td>
+        <td>Machine Learning in Agriculture: A Review (2018) [8]</td>
+        <td>Reviews machine learning for crop management, disease, species,
+          water, and soil tasks.</td>
+        <td>Shows opportunities for combining imagery with sensor-informed
+          farm systems.</td>
+        <td>Applications use different crops, data, and operational settings.</td>
+        <td>Supports the platform direction while leaving sensor-growth
+          correlation as future work.</td></tr>
+      <tr><td>9</td>
+        <td>Review of IoT applications in agro-industrial and environmental
+          fields (2017) [9]</td>
+        <td>Reviews IoT applications, architectures, and communication in
+          agricultural and environmental contexts.</td>
+        <td>Provides context for remote sensing and farm-data integration.</td>
+        <td>Does not verify MycoField's device firmware or its Supabase write
+          flow.</td>
+        <td>Informs the reported ESP32-CAM/DHT22/Supabase deployment context.</td></tr>
+      <tr><td>10</td>
+        <td>Wild mushroom classification based on improved MobileViT deep
+          learning (2023, preprint) [10]</td>
+        <td>Proposes a CNN/attention-based approach for wild mushroom
+          classification.</td>
+        <td>Directly concerns mushroom imagery and image-level classification.</td>
+        <td>Preprint; species/toxicity classification is not object detection,
+          bag contamination, or MycoField validation.</td>
+        <td>Highlights that mushroom classification is a distinct task from
+          localization and contamination screening.</td></tr>
+      <tr><td>11</td>
+        <td>YOLO Performance Metrics, Ultralytics documentation [11]</td>
+        <td>Defines precision, recall, mAP, and detection-evaluation
+          conventions used by the training framework.</td>
+        <td>Practical reference for interpreting detector output.</td>
+        <td>Software documentation, not a peer-reviewed study or a guarantee
+          about local metric validity.</td>
+        <td>Supports consistent reporting of the repository's YOLO
+          experiments.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>7. Research Gap</h2>
+  <p>
+    Much of the cited literature studies a single task—classification,
+    localization, plant-disease recognition, or sensor monitoring—or evaluates
+    on a specific benchmark. Those results do not directly resolve the
+    challenges of mushroom cultivation imagery, bag-level visual screening,
+    reviewed labels, and live farm conditions. MycoField's POC brings
+    image-based mushroom detection, a separate contamination screen, manual
+    annotation, FastAPI services, and a dashboard into one practical review
+    workflow. The team also reports an IoT farm setup. It is not claimed to be
+    the first or a complete automated farm system. The main remaining research
+    gaps are semantic annotation review, independent farm evaluation, and
+    longitudinal image data for future tracking.
+  </p>
+
+  <h2>8. Methodology</h2>
+  <ol>
+    <li><strong>Dataset acquisition and source review.</strong> Use the local
+      oyster-mushroom detection source and one-class contamination YOLO data
+      for their respective tasks. Inspect the health/disease and
+      species/category datasets separately. Preserve original sources and
+      record provenance.</li>
+    <li><strong>Task separation and preparation.</strong> Keep detection boxes,
+      image-level health classes, species/category labels, and maturity-stage
+      labels separate. Remove or group duplicate copies in derived datasets;
+      assign connected near-duplicate/capture groups to a single split where
+      possible.</li>
+    <li><strong>Manual annotation and review.</strong> Use the local browser
+      annotator to assign classes, draw or correct bounding boxes, inspect
+      annotation history, and explicitly mark reviewed empty-label images.
+      An absent label is not assumed to be a verified negative.</li>
+    <li><strong>Mushroom detection.</strong> The configured production
+      YOLO11n primary and support checkpoints generate detections on image
+      crops/tiles. The application combines overlapping-tile predictions,
+      applies duplicate suppression, requires agreement between primary and
+      support detections, and filters detections overlapping selected scene
+      objects/person regions.</li>
+    <li><strong>Contamination screening.</strong> A separate configured
+      YOLO11n checkpoint predicts the one-class <code>contamination</code>
+      bounding boxes. The application applies the 0.50 production confidence
+      threshold and filters selected scene/mushroom overlaps. This is visual
+      screening, not a confirmed biological diagnosis or a healthy/infected
+      image classifier.</li>
+    <li><strong>API integration.</strong> FastAPI serves dashboard pages,
+      validates uploaded image types/sizes, runs configured model inference,
+      and returns structured detection results and annotated-image data.
+      Dataset APIs provide local inspection, annotation, validation, and
+      export.</li>
+    <li><strong>Dashboard result interpretation.</strong> The browser displays
+      prediction labels, detection boxes, and confidence information. Scores
+      are model outputs and require human interpretation.</li>
+    <li><strong>Evaluation.</strong> Use task-specific validation/test
+      datasets and report precision, recall, mAP50, and mAP50-95. The
+      documented candidate metrics have split-overlap/annotation limitations;
+      no farm-accuracy conclusion is drawn.</li>
+    <li><strong>Future farm-data collection.</strong> Install a fixed camera,
+      collect consistent dated images (for example Day 1–Day 14), link images
+      to cultivation-bag identity and sensor records, manually annotate
+      sequences, and evaluate tracking/growth only after this dataset exists.</li>
+  </ol>
+
+  <h2>9. Current System Architecture</h2>
+  <div class="diagram">
+    <div><span class="flow">User</span></div>
+    <div>↓</div>
+    <div><span class="flow">MycoField Web Dashboard</span></div>
+    <div>↓ image upload / request; response / visualization ↑</div>
+    <div><span class="flow">FastAPI Backend</span></div>
+    <div>↓ image validation and preprocessing</div>
+    <div><span class="flow">Mushroom primary YOLO11n</span>
+      <span class="flow">Mushroom support YOLO11n</span>
+      <span class="flow">Contamination YOLO11n</span></div>
+    <div>↓ agreement / overlap filtering / threshold</div>
+    <div><span class="flow">Boxes, labels, confidence, annotated image</span></div>
+    <div>↓</div>
+    <div><span class="flow">Dashboard result review</span></div>
+  </div>
+  <p>
+    <strong>Persistence and farm-data boundary:</strong> local SQLite/SQLAlchemy
+    stores local application and dataset metadata. The deployed configuration
+    uses Supabase for farm records/images as reported by the team; checked-in
+    dashboard REST paths read configured Supabase relations and image objects.
+    Device-side writes are external to the repository. Manual annotation
+    working images/labels are stored locally in the dataset manager and are not
+    silently stored in Supabase Storage.
+  </p>
+  <p class="caption"><strong>Figure 1.</strong> Current image-analysis and
+    record-viewing POC. Model paths and behavior follow repository defaults;
+    device writes are reported by the team and are not repository source.</p>
+
+  <h2>10. Future CCTV Architecture — Not Implemented</h2>
+  <div class="diagram future">
+    <div><span class="flow future">Fixed CCTV camera</span></div>
+    <div>↓ periodic, timestamped capture</div>
+    <div><span class="flow future">Day 1–Day 14 image sequence</span></div>
+    <div>↓ link each image to cultivation bag and environment readings</div>
+    <div><span class="flow future">Future backend and human annotation</span></div>
+    <div>↓ detect + associate objects between dates</div>
+    <div><span class="flow future">Future mushroom tracking and size/count measurement</span></div>
+    <div>↓ research and independent evaluation required</div>
+    <div><span class="flow future">Future growth-stage / harvest-readiness estimates</span></div>
+    <div>↓ correlate with reviewed contamination/sensor timeline</div>
+    <div><span class="flow future">Future farm-level longitudinal dashboard</span></div>
+  </div>
+  <p class="caption"><strong>Figure 2.</strong> Proposed future research workflow.
+    None of the CCTV time-series collection, object tracking, growth measurement,
+    stage estimation, yield prediction, or longitudinal dashboard functions
+    depicted here is claimed as currently implemented.</p>
+
+  <h2>11. Dataset Description and Status</h2>
+  <table>
+    <thead><tr>
+      <th>Dataset / task</th><th>Purpose and format</th><th>Observed size / annotations</th>
+      <th>Classes</th><th>Status and limitation</th>
+    </tr></thead>
+    <tbody>
+      <tr><td>Oyster mushroom detection</td>
+        <td>YOLO object-detection source and derived candidate</td>
+        <td>Prepared candidate: 555 images, 8,243 in-bounds boxes; train/val/test
+          = 388/83/84. The source split had 39 out-of-bounds boxes and
+          cross-split near-duplicate findings.</td>
+        <td><code>mushroom</code></td>
+        <td>Candidate split passed structural/duplicate validation, but has
+          no empty/background images; label semantics and farm generalization
+          remain unverified.</td></tr>
+      <tr><td>Contamination detection</td>
+        <td>One-class YOLO object-detection source and cleaned candidate</td>
+        <td>Clean candidate: 742 annotated images, 786 boxes; split
+          520/111/111. Another inventory reports a source with 1,566 images,
+          958 boxes and 665 empty labels; previous source artifacts also show
+          conflicting 1,742-image and 1,067/1,069-box counts.</td>
+        <td><code>contamination</code></td>
+        <td>Empty-label meaning is unknown; 665 examples are not confirmed
+          negatives. Clean candidate validator passed structural/group checks,
+          but semantic label quality is not fully verified.</td></tr>
+      <tr><td>Disease / health classification</td>
+        <td>Image-level classification dataset/component</td>
+        <td>Existing four-class project split: 680 images; external
+          three-class review copy: 683 unique images. External labels have not
+          been mapped to project classes.</td>
+        <td><code>healthy</code>, <code>mixed_infected</code>,
+          <code>single_black_mold</code>, <code>single_green_mold</code>
+          (existing classifier class file)</td>
+        <td>Separate health-screening component; provenance/independent
+          performance is not fully verified. Not the contamination detector.</td></tr>
+      <tr><td>Bangladesh mushroom species/category</td>
+        <td>ImageFolder classification, no object boxes</td>
+        <td>Archive: 850 readable images/five folders; prepared unique copy:
+          833 images after 17 exact duplicates removed.</td>
+        <td>Five source folder categories</td>
+        <td>Separate species/category research only. Not mushroom detection,
+          contamination, or farm validation; embedded source description
+          conflicts with archive contents.</td></tr>
+      <tr><td>Oyster maturity / growth annotations</td>
+        <td>Historical YOLO maturity-label preparation</td>
+        <td>Prepared: 555 images and 8,242 recognized mature/immature boxes.</td>
+        <td><code>mature</code>, <code>immature</code></td>
+        <td>Historical, separate task. No maturity model was trained and no
+          current growth feature is claimed.</td></tr>
+      <tr><td>Farm validation</td>
+        <td>Independently reviewed images from MycoField farm/camera</td>
+        <td>No confirmed evaluation results in the checked-in reports.</td>
+        <td>Must match the selected detector task</td>
+        <td>Farm accuracy / generalization is <strong>NOT MEASURED</strong>.</td></tr>
+    </tbody>
+  </table>
+  <div class="warning">
+    <strong>Count reconciliation required:</strong> do not mix the historical
+    source totals with the clean 742-image/786-box candidate. Freeze one exact
+    dataset path/version for the final report and regenerate its inventory and
+    model evaluation. Inconsistent source snapshots remain explicitly
+    unresolved here.
+  </div>
+
+  <h2>12. Model Descriptions</h2>
+  <h3>12.1 Production mushroom detector</h3>
+  <ul>
+    <li><strong>Architecture:</strong> YOLO11n class model as recorded in the
+      production run configuration.</li>
+    <li><strong>Primary class:</strong> <code>mushroom</code>.</li>
+    <li><strong>Configured checkpoint:</strong>
+      <code>ai_models/yolov11/runs/mushroom_detector_gpu/weights/best.pt</code>.</li>
+    <li><strong>Support checkpoint:</strong>
+      <code>ai_models/yolov11/runs/mushroom_detector_background/weights/best.pt</code>.
+      The inference pipeline requires overlap/agreement before accepting
+      primary detections.</li>
+    <li><strong>Current processing:</strong> images are searched with
+      overlapping 256-pixel or 512-pixel tiles depending on image size,
+      resized for model inference at 640, then duplicate-suppressed. The code
+      requires support detections above 0.2 with at least 0.2 IoU agreement,
+      and filters selected scene-object/person overlaps.</li>
+    <li><strong>Interpretation:</strong> output boxes are screening detections,
+      not a validated count of every mushroom under farm conditions.</li>
+  </ul>
+  <h3>12.2 Production contamination detector</h3>
+  <ul>
+    <li><strong>Architecture:</strong> YOLO11n, initialized/trained from
+      <code>yolo11n.pt</code> as shown in the run configuration.</li>
+    <li><strong>Class:</strong> one detection class,
+      <code>contamination</code>.</li>
+    <li><strong>Configured checkpoint:</strong>
+      <code>ai_models/yolov11/runs/mushroom_contamination_kaggle_gpu/weights/best.pt</code>.</li>
+    <li><strong>Production confidence threshold:</strong> 0.50.</li>
+    <li><strong>Inference endpoint:</strong>
+      <code>POST /api/v1/predict-contamination</code>. Combined image analysis
+      is available at <code>POST /api/v1/predict</code>.</li>
+    <li><strong>Interpretation:</strong> separate visible-region detector.
+      It is not equivalent to fungal diagnosis or a four-class health
+      classifier, and source label semantics need review.</li>
+  </ul>
+  <h3>12.3 Health/disease classifier (secondary component)</h3>
+  <p>
+    A MobileNetV3-Small health-screening component and class file exist in the
+    repository. Its classes are <code>healthy</code>,
+    <code>mixed_infected</code>, <code>single_black_mold</code>, and
+    <code>single_green_mold</code>. It is separate from contamination object
+    detection. Its complete training provenance and independent validation
+    have not been established; it is not the primary result in this review.
+  </p>
+
+  <h2>13. Experimental Results</h2>
+  <h3>13.1 Mushroom detector comparison</h3>
+  <table>
+    <thead><tr><th>Evaluation on prepared oyster candidate test split</th>
+      <th>Production checkpoint (baseline)</th><th>New mushroom candidate</th></tr></thead>
+    <tbody>
+      <tr><td>Precision</td><td>0.7966</td><td>0.8023</td></tr>
+      <tr><td>Recall</td><td>0.7404</td><td>0.6441</td></tr>
+      <tr><td>mAP@50</td><td>0.8104</td><td>0.7496</td></tr>
+      <tr><td>mAP@50–95</td><td>0.4776</td><td>0.4147</td></tr>
+      <tr><td>Promotion decision</td><td>Remains configured production checkpoint</td>
+        <td><strong>Not promoted</strong></td></tr>
+    </tbody>
+  </table>
+  <p>
+    These are dataset-split evaluation metrics, not farm results. The candidate
+    had slightly higher precision but lower recall and lower mAP values than
+    the read-only production checkpoint on the comparison split, so it was not
+    selected for promotion. Training overlap between baseline and evaluation
+    imagery could not be ruled out; this is a diagnostic comparison, not proof
+    of generalization.
+  </p>
+  <h3>13.2 Contamination candidate metrics</h3>
+  <table>
+    <thead><tr><th>Metric</th><th>Clean candidate test split</th></tr></thead>
+    <tbody>
+      <tr><td>Precision</td><td>0.8867</td></tr>
+      <tr><td>Recall</td><td>0.8270</td></tr>
+      <tr><td>F1</td><td>0.8558</td></tr>
+      <tr><td>mAP@50</td><td>0.8771</td></tr>
+      <tr><td>mAP@50–95</td><td>0.6590</td></tr>
+      <tr><td>Promotion</td><td>Not promoted; production checkpoint/configuration unchanged</td></tr>
+    </tbody>
+  </table>
+  <p>
+    These metrics are based on the source dataset and its existing annotations.
+    They do <strong>not</strong> represent real-farm performance or
+    contamination accuracy. 107 of 111 candidate test images overlapped the
+    older production checkpoint's training split. No confirmed clean-negative
+    set, manually verified semantic annotation quality, or independent
+    production comparison on a verified holdout is available. A separate
+    production-versus-candidate diagnostic on the current candidate test split
+    is summarized below, but the split's label and overlap limitations remain.
+    Use these values only with those limitations shown beside them.
+  </p>
+  <h3>13.3 Supplied-image contamination failure diagnostic</h3>
+  <p>
+    A diagnostic-only run traced the supplied 474 × 355 WebP image through
+    <code>POST /api/v1/predict</code> using the existing production checkpoint,
+    application filters, and unchanged 0.50 threshold. The combined endpoint
+    returned two mushroom detections (confidence 0.4153 and 0.4068) and no
+    contamination detections. A separate health-screening component reported
+    <code>suspected_contamination</code>; this is not a contamination-detector
+    box or biological confirmation.
+  </p>
+  <table>
+    <thead><tr><th>Checkpoint</th><th>Confidence threshold</th>
+      <th>Raw boxes after NMS</th><th>Boxes after application filters</th>
+      <th>Observation</th></tr></thead>
+    <tbody>
+      <tr><td>Production</td><td>0.50</td><td>0</td><td>0</td>
+        <td>Current deployed behavior on this image.</td></tr>
+      <tr><td>Production</td><td>0.20 and above, tested through 0.40</td>
+        <td>0</td><td>0</td><td>No boxes emitted.</td></tr>
+      <tr><td>Production</td><td>0.10 / 0.05</td><td>2</td><td>2</td>
+        <td>Scores 0.1523 and 0.1203; both survive existing application filters.</td></tr>
+      <tr><td>Candidate, not promoted</td><td>0.20 / 0.10</td><td>1</td><td>1</td>
+        <td>One box with score 0.2257.</td></tr>
+      <tr><td>Candidate, not promoted</td><td>0.05</td><td>2</td><td>2</td>
+        <td>Two boxes; low-threshold output is not evidence of accurate localization.</td></tr>
+    </tbody>
+  </table>
+  <p>
+    The production boxes survive application filtering when they are emitted,
+    so filtering is not the immediate cause of this miss. The immediate
+    mechanism is insufficient model confidence at the production threshold;
+    the reason for low confidence is not established by this single case.
+    Lowering the production threshold is not recommended based on this
+    diagnostic alone.
+  </p>
+  <p>
+    A deterministic visual audit covered one annotated box from each of 24
+    candidate training images. All 24 decisions remain <code>UNCERTAIN</code>:
+    boxes variably cover grow bags/substrate and fungal or mushroom-like
+    objects. Visual appearance cannot confirm whether a fungal body is the
+    intended contaminant or whether the task target is a whole bag. The
+    candidate dataset has 742 images and 786 boxes, but no confirmed negative
+    images; empty labels in the raw source remain unknown. These observations
+    identify target-definition and negative-data risks, not proof that the
+    labels are incorrect.
+  </p>
+  <p>
+    On the clean candidate's 111-image test split at confidence 0.25 and IoU
+    0.50, the production checkpoint produced 2 boxes (1 TP, 1 FP, 122 FN
+    against existing annotations); the candidate produced 111 boxes
+    (96 TP, 15 FP, 27 FN). The candidate's 53/111 boxes covering more than
+    half an image are consistent with the broad annotation distribution.
+    These are annotation-relative diagnostic counts, not mAP or verified
+    biological accuracy; they must not be used alone to promote the candidate.
+    Production and candidate checkpoint hashes were unchanged by the run.
+  </p>
+  <p>
+    The diagnostic runner, full JSON results, overlay images, and preliminary
+    audit CSV are in <code>diagnostics/contamination_failure/</code> and
+    <code>data/review/contamination_semantic_audit.csv</code>. See the
+    diagnostic README for thresholds, filter trace, caveats, and recommended
+    next steps.
+  </p>
+
+  <h2>14. Current POC Screenshots</h2>
+  <p>
+    No verified dashboard/inference screenshots were found among the
+    repository's dashboard assets. The web icon is not evidence of a working
+    screen, so the following spaces are intentional placeholders. Replace
+    them with genuine screenshots from the actual application; do not use
+    generated mockups as implementation evidence.
+  </p>
+  <div class="placeholder">[SCREENSHOT TO BE ADDED — MycoField main dashboard]</div>
+  <p class="caption"><strong>Figure 3.</strong> Main dashboard with a redacted
+    farm image and available sensor records.</p>
+  <div class="placeholder">[SCREENSHOT TO BE ADDED — manual image upload and analysis]</div>
+  <p class="caption"><strong>Figure 4.</strong> User image selection and
+    uploaded-image analysis screen.</p>
+  <div class="placeholder">[SCREENSHOT TO BE ADDED — mushroom detection]</div>
+  <p class="caption"><strong>Figure 5.</strong> Mushroom detection output with
+    visible boxes and detection confidence.</p>
+  <div class="placeholder">[SCREENSHOT TO BE ADDED — contamination screening]</div>
+  <p class="caption"><strong>Figure 6.</strong> Separate contamination-screen
+    output with the predicted region and screening status.</p>
+  <div class="placeholder">[SCREENSHOT TO BE ADDED — annotation validation/export]</div>
+  <p class="caption"><strong>Figure 7.</strong> Manual annotation and dataset
+    validation/export workflow.</p>
+
+  <h2>15. Sample Code</h2>
+  <p>
+    The excerpt below shows the implemented upload endpoint shape. The shared
+    image reader checks supported MIME type, verifies that file contents match
+    the declared image format, applies upload/pixel limits, and decodes RGB
+    pixels before inference. The endpoint then calls the image-analysis
+    routine, which returns structured results or an explicit error response.
+  </p>
+  <pre><code>@router.post("/api/v1/predict-contamination")
+async def predict_contamination(image: UploadFile = File(...)) -> JSONResponse:
+    try:
+        source_image = await _read_uploaded_image(image)
+    except (UnsupportedImageUpload, InvalidImageUpload,
+            OversizedImageUpload) as error:
+        return _upload_error_response(error)
+    try:
+        return JSONResponse(
+            content=_predict_contamination_image(source_image)
+        )
+    except FileNotFoundError:
+        logger.exception("The contamination model is unavailable")
+        return JSONResponse(
+            status_code=503,
+            content={"error": "The screening model is unavailable."},
+        )</code></pre>
+  <p>
+    The model output contains a screening prediction/status, confidence,
+    detection boxes, count, and an annotated-image payload. It should be
+    interpreted as model-assisted visual screening and not as a confirmed
+    contamination diagnosis. See <code>backend/app/api/dashboard.py</code> for
+    the full implementation and error paths.
+  </p>
+
+  <h2>16. Implementation</h2>
+  <table>
+    <thead><tr><th>Layer</th><th>Technology / component</th><th>Verified responsibility / boundary</th></tr></thead>
+    <tbody>
+      <tr><td>Frontend</td><td>HTML, CSS, JavaScript in the dashboard template</td>
+        <td>Farm dashboard, upload/inference presentation, and separate local
+          annotation UI.</td></tr>
+      <tr><td>Backend/API</td><td>Python, FastAPI, Uvicorn</td>
+        <td>Dashboard pages, inference, dataset APIs, and configured
+          Supabase REST reads.</td></tr>
+      <tr><td>Computer vision</td><td>Ultralytics YOLO, PyTorch, Pillow; OpenCV
+          in CV/data utilities</td>
+        <td>Configured model inference and image/dataset operations.</td></tr>
+      <tr><td>Local persistence</td><td>SQLAlchemy and SQLite</td>
+        <td>Local application and annotation/dataset metadata.</td></tr>
+      <tr><td>Farm records/images</td><td>Supabase (deployed setup, per team)</td>
+        <td>Dashboard read path is in repository; device-side writer is not.</td></tr>
+      <tr><td>Hardware</td><td>ESP32-CAM and DHT22 (team-reported setup)</td>
+        <td>Firmware, pin/wiring map, and device-to-Supabase write code are not
+          checked into <code>firmware/</code>.</td></tr>
+    </tbody>
+  </table>
+  <p>
+    Annotation workspaces use local dataset-manager files and are not the
+    same storage path as deployed farm images. The codebase retains
+    out-of-scope prototype routes and research artifacts; their presence
+    should not be described as a current validated deliverable.
+  </p>
+
+  <h2>17. Testing Strategy and Current Results</h2>
+  <table>
+    <thead><tr><th>Test layer</th><th>Approach</th><th>Current evidence</th><th>Boundary</th></tr></thead>
+    <tbody>
+      <tr><td>Backend/API</td><td>Pytest suite covering health, data APIs,
+        detector regression/candidate utilities, upload analysis, camera/API,
+        alerts, and workflow paths.</td><td>94 passed; one existing Pydantic
+        deprecation warning (re-run 4 October 2026).</td><td>Passing backend tests
+        do not establish model or farm accuracy.</td></tr>
+      <tr><td>Python compilation</td><td><code>compileall</code> over
+        <code>backend</code> and <code>scripts</code>.</td><td>Passed (4 October
+        2026).</td><td>Syntax/import compilation only.</td></tr>
+      <tr><td>Image upload</td><td>Validate supported image type, file
+        signature/format, file size, and pixel count.</td><td>Implemented and
+        exercised by upload/API tests.</td><td>Does not validate image
+        suitability for farm inference.</td></tr>
+      <tr><td>Model paths</td><td>Production and candidate checkpoints,
+        result JSON, and API routes inspected.</td><td>Production checkpoint
+        files exist locally; candidates remain unpromoted.</td><td>Final
+        presentation laptop/configuration still needs end-to-end confirmation.</td></tr>
+      <tr><td>Model evaluation</td><td>Dataset test split metrics and
+        annotation-relative diagnostics.</td><td>Metrics reported in Section 13.</td><td>Not independent farm validation; labels and overlap caveats apply.</td></tr>
+      <tr><td>Dashboard and device integration</td><td>Must be demonstrated
+        against the deployed Supabase project and actual sensor/camera.</td><td>Not
+        verified by repository tests.</td><td>Capture real evidence without
+        credentials or private data.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>18. Current Limitations</h2>
+  <ol>
+    <li>No independent, reviewed real-farm detection validation results are
+      recorded; farm generalization is not measured.</li>
+    <li>Contamination annotation semantics require further manual review; empty
+      labels in the source are not confirmed healthy/negative images. A
+      preliminary 24-box visual audit recorded all decisions as uncertain;
+      define whether the intended target is bag-level or localized before
+      relabeling or retraining.</li>
+    <li>The supplied image produced no production contamination box at
+      confidence 0.50; low-confidence boxes appeared only at 0.10 and below.
+      This case does not identify the cause of low confidence or validate a
+      lower operating threshold.</li>
+    <li>Contamination dataset snapshots have inconsistent totals. The exact
+      dataset version used for the final demo/report must be frozen and its
+      counts regenerated.</li>
+    <li>Public/source dataset performance is not equivalent to farm
+      performance. Camera position, substrate, bag appearance, lighting,
+      occlusion, and cultivation conditions may change results.</li>
+    <li>The clean contamination candidate test split overlaps the older
+      production checkpoint's training images (107/111), limiting independent
+      interpretation.</li>
+    <li>The mushroom candidate did not outperform the production baseline on
+      the recorded mAP/recall metrics and was not promoted. Baseline training
+      overlap is not fully established.</li>
+    <li>The health/disease classifier exists, but its training provenance and
+      independent validation are not fully verified; it is not the main POC
+      result.</li>
+    <li>No fixed-CCTV Day 1–Day 14 sequence has been collected in the evidence
+      reviewed for this report. Growth analysis has not been trained or
+      validated.</li>
+    <li>Yield prediction, harvest-readiness, longitudinal bag tracking, and
+      environment-growth correlation are future research tasks.</li>
+    <li>The actual firmware, wiring map, and device-side Supabase write code
+      are outside this repository; the deployed data path needs separate
+      reproducibility evidence.</li>
+    <li>No actual dashboard/model screenshots were available among the
+      checked-in dashboard image assets; placeholders must be replaced before
+      submission.</li>
+  </ol>
+
+  <h2>19. Future Work</h2>
+  <ol>
+    <li><strong>Complete and freeze the current POC:</strong> select exact
+      production checkpoints, class maps, thresholds, image settings, and
+      dataset version for the demonstration.</li>
+    <li><strong>Review contamination annotations:</strong> manually audit
+      representative boxes and verify clean negatives; correct labels in a
+      tracked derived dataset.</li>
+    <li><strong>Document the deployment:</strong> archive the actual firmware,
+      wiring/pin map, device configuration, Supabase schema/storage flow, and
+      redacted operational evidence.</li>
+    <li><strong>Deploy a fixed camera (future):</strong> establish a stable
+      camera position, field of view, lighting, schedule, and bag identity.</li>
+    <li><strong>Collect longitudinal data (future):</strong> gather
+      timestamped images across Day 1–Day 14 and relevant sensor readings for
+      multiple cultivation bags/cycles.</li>
+    <li><strong>Annotate the sequence (future):</strong> define operational
+      label criteria for mushroom boxes, growth stage, size, contamination,
+      and harvest readiness; use independent review.</li>
+    <li><strong>Develop temporal analysis (future):</strong> assess object
+      association/tracking before computing growth or size trajectories.
+      Evaluate stage estimation and yield-related targets only with appropriate
+      ground truth.</li>
+    <li><strong>Evaluate in the farm (future):</strong> create a leakage-free,
+      farm-representative holdout and report per-class errors, conditions, and
+      operating limitations before making deployment claims.</li>
+  </ol>
+
+  <h2>20. Outcome of the Project</h2>
+  <p>
+    MycoField currently demonstrates an integrated software POC for
+    uploaded-image mushroom detection and separate contamination screening
+    through a FastAPI backend and browser dashboard. The repository also
+    contains a manual annotation workflow and dataset preparation/validation
+    scripts, supporting review and development of project-specific detection
+    data. The project team reports an ESP32-CAM/DHT22/Supabase farm setup;
+    device-side source is maintained outside the checked-in repository.
+  </p>
+  <p>
+    The project establishes a foundation for future fixed-camera,
+    longitudinal monitoring, but does not yet implement Day 1–Day 14 tracking,
+    growth measurement, growth-stage estimation, or yield prediction. The
+    contamination candidate's source-dataset scores and mushroom candidate
+    comparison must be reported with their dataset and overlap limitations.
+    Independent, reviewed farm validation remains necessary before claiming
+    real-world accuracy or declaring a generally “best” model.
+  </p>
+
+  <h2>21. Findings</h2>
+  <ul>
+    <li>YOLO-based image detection can be integrated with the mushroom-farm
+      image-analysis workflow in the current FastAPI POC.</li>
+    <li>Separate detection tasks and class semantics are required for
+      mushroom localization, contamination-region screening, and health
+      classification.</li>
+    <li>The current mushroom inference pipeline combines primary and support
+      detections and applies crop/tile and overlap-filtering logic.</li>
+    <li>Dataset provenance, annotation semantics, and duplicate-aware split
+      construction materially affect how evaluation scores should be read.</li>
+    <li>Source-dataset metrics alone cannot establish farm performance.</li>
+    <li>Longitudinal CCTV images linked to bag identities and sensor records
+      would be needed to investigate growth trajectories in future work.</li>
+    <li>Independent farm validation and human review are required before
+      production claims.</li>
+  </ul>
+
+  <h2>22. Software and System Requirements</h2>
+  <h3>Software components</h3>
+  <table>
+    <thead><tr><th>Component</th><th>Technology</th><th>Purpose</th></tr></thead>
+    <tbody>
+      <tr><td>Backend</td><td>Python, FastAPI, Uvicorn</td><td>HTTP API,
+        dashboard routes, image inference, and dataset management.</td></tr>
+      <tr><td>Model runtime</td><td>Ultralytics YOLO, PyTorch</td><td>YOLO
+        checkpoint loading and computer-vision inference/training workflows.</td></tr>
+      <tr><td>Image/data utilities</td><td>Pillow, OpenCV, NumPy and
+        project scripts</td><td>Image decoding, transformation, validation,
+        and dataset operations where used.</td></tr>
+      <tr><td>Web client</td><td>HTML, CSS, JavaScript, modern browser</td>
+        <td>Dashboard, uploads, result display, and annotator.</td></tr>
+      <tr><td>Local persistence</td><td>SQLAlchemy, SQLite</td><td>Local app
+        and dataset metadata persistence.</td></tr>
+      <tr><td>Farm deployment service</td><td>Supabase (team-reported
+        deployment)</td><td>Farm records/images; configured read paths exist in
+        repository.</td></tr>
+      <tr><td>Development environment</td><td>Windows and Python virtual
+        environment</td><td>Repository development and running commands.</td></tr>
+    </tbody>
+  </table>
+  <h3>Hardware</h3>
+  <ul>
+    <li>A laptop/PC capable of running the backend, browser, and configured
+      model checkpoints.</li>
+    <li>ESP32-CAM and DHT22 are used in the farm setup as reported by the
+      project team; exact camera board, wiring, pin assignments, and firmware
+      must be documented from the deployed hardware.</li>
+    <li>No additional CPU/GPU, memory, or camera specifications are asserted
+      here because they have not been verified as fixed project requirements.</li>
+  </ul>
+
+  <h2>23. Project Plan and Status</h2>
+  <table>
+    <thead><tr><th>Phase</th><th>Activity</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Requirement and current-scope definition</td><td class="status-done">Current POC scope documented; final approval is project-team responsibility.</td></tr>
+      <tr><td>2</td><td>Collect and inspect task-specific datasets</td><td class="status-done">Local sources inspected; preserve task boundaries and resolve source-count conflict.</td></tr>
+      <tr><td>3</td><td>Prepare and validate detector datasets</td><td class="status-done">Prepared candidate reports exist; semantic review remains required.</td></tr>
+      <tr><td>4</td><td>Mushroom detection</td><td class="status-done">Production checkpoint configured; new candidate evaluated and not promoted.</td></tr>
+      <tr><td>5</td><td>Contamination screening</td><td class="status-done">Production checkpoint configured; clean candidate evaluated but not promoted.</td></tr>
+      <tr><td>6</td><td>Dashboard / FastAPI image-analysis POC</td><td class="status-done">Implemented in repository; verify end-to-end on final demo setup.</td></tr>
+      <tr><td>7</td><td>Manual annotation workflow</td><td class="status-done">Implemented; prepare final screenshots and reviewed examples.</td></tr>
+      <tr><td>8</td><td>Contamination semantic/negative-label review</td><td class="status-pending">In progress / required before stronger performance claims.</td></tr>
+      <tr><td>9</td><td>Resolve exact dataset version and counts</td><td class="status-pending">Pending; source snapshots conflict.</td></tr>
+      <tr><td>10</td><td>Independent real-farm validation</td><td class="status-pending">Not measured; collect and reserve farm data.</td></tr>
+      <tr><td>11</td><td>Fixed CCTV deployment</td><td>Future work; not implemented.</td></tr>
+      <tr><td>12</td><td>Day 1–Day 14 sequence collection and tracking</td><td>Future work; data not collected.</td></tr>
+      <tr><td>13</td><td>Growth-stage/size/harvest analysis</td><td>Future work; no current trained/evaluated growth model.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>24. Conclusion / Summary</h2>
+  <p>
+    MycoField is a mushroom-farm monitoring POC centered on mushroom
+    detection, separate contamination-region screening, uploaded-image
+    analysis, a web dashboard, FastAPI model services, and a manual dataset
+    annotation/export workflow. The repository demonstrates the software
+    integration and includes prepared candidate datasets, detector
+    checkpoints, evaluation records, and backend tests. The project team
+    reports ESP32-CAM, DHT22, and Supabase in the deployed setup, although
+    device firmware and device-to-Supabase write code are not part of the
+    checked-in source.
+  </p>
+  <p>
+    The evaluated mushroom candidate was not promoted because its recorded
+    recall and mAP metrics were below the production baseline on the comparison
+    split. The contamination candidate's reported metrics are source-dataset
+    scores with overlap and annotation-semantic limitations, not farm
+    accuracy. A diagnostic supplied-image run found no contamination box at
+    the production threshold; two boxes appeared only at low confidence and
+    survived application filtering. A preliminary annotation audit left all
+    24 sampled targets uncertain, and the clean candidate has no confirmed
+    negatives. Keep the production threshold and checkpoints unchanged while
+    the task definition and labels are reviewed. The principal next steps are
+    to reconcile dataset versions, review contamination annotations and
+    negatives, verify the final demo configuration, document the actual
+    deployment, and collect independent farm-validation data. Fixed CCTV,
+    Day 1–Day 14 tracking, and growth analysis remain future research.
+  </p>
+
+  <h2>References</h2>
+  <ol class="references">
+    <li>J. Redmon, S. Divvala, R. Girshick, and A. Farhadi, “You Only Look
+      Once: Unified, Real-Time Object Detection,” in <em>Proceedings of the
+      IEEE Conference on Computer Vision and Pattern Recognition</em>, 2016,
+      pp. 779–788. DOI:
+      <a href="https://doi.org/10.1109/CVPR.2016.91">10.1109/CVPR.2016.91</a>.</li>
+    <li>T.-Y. Lin, M. Maire, S. Belongie, J. Hays, P. Perona, D. Ramanan,
+      P. Dollár, and C. L. Zitnick, “Microsoft COCO: Common Objects in
+      Context,” in <em>Computer Vision – ECCV 2014</em>, pp. 740–755. DOI:
+      <a href="https://doi.org/10.1007/978-3-319-10602-1_48">10.1007/978-3-319-10602-1_48</a>.</li>
+    <li>Z. Zou, K. Chen, Z. Shi, Y. Guo, and J. Ye, “Object Detection in 20
+      Years: A Survey,” <em>arXiv preprint</em>, arXiv:1905.05055, 2019.
+      <a href="https://arxiv.org/abs/1905.05055">https://arxiv.org/abs/1905.05055</a>.</li>
+    <li>S. P. Mohanty, D. P. Hughes, and M. Salathé, “Using Deep Learning for
+      Image-Based Plant Disease Detection,” <em>Frontiers in Plant Science</em>,
+      vol. 7, article 1419, 2016. DOI:
+      <a href="https://doi.org/10.3389/fpls.2016.01419">10.3389/fpls.2016.01419</a>.</li>
+    <li>K. P. Ferentinos, “Deep learning models for plant disease detection
+      and diagnosis,” <em>Computers and Electronics in Agriculture</em>,
+      vol. 145, pp. 311–318, 2018. DOI:
+      <a href="https://doi.org/10.1016/j.compag.2018.01.009">10.1016/j.compag.2018.01.009</a>.</li>
+    <li>A. Fuentes, S. Yoon, S. C. Kim, and D. S. Park, “A robust deep-learning-based
+      detector for real-time tomato plant diseases and pest recognition,”
+      <em>Sensors</em>, vol. 17, no. 9, article 2022, 2017. DOI:
+      <a href="https://doi.org/10.3390/s17092022">10.3390/s17092022</a>.</li>
+    <li>A. Kamilaris and F. X. Prenafeta-Boldú, “Deep learning in agriculture:
+      A survey,” <em>Computers and Electronics in Agriculture</em>, vol. 147,
+      pp. 70–90, 2018. DOI:
+      <a href="https://doi.org/10.1016/j.compag.2018.02.016">10.1016/j.compag.2018.02.016</a>.</li>
+    <li>K. G. Liakos, P. Busato, D. Moshou, S. Pearson, and D. Bochtis,
+      “Machine Learning in Agriculture: A Review,” <em>Sensors</em>, vol. 18,
+      no. 8, article 2674, 2018. DOI:
+      <a href="https://doi.org/10.3390/s18082674">10.3390/s18082674</a>.</li>
+    <li>J. M. Talavera et al., “Review of IoT applications in agro-industrial
+      and environmental fields,” <em>Computers and Electronics in Agriculture</em>,
+      vol. 142, pp. 283–297, 2017. DOI:
+      <a href="https://doi.org/10.1016/j.compag.2017.09.015">10.1016/j.compag.2017.09.015</a>.</li>
+    <li>Y. Peng, Y. Xu, J. Shi, and S. Jiang, “Wild mushroom classification
+      based on improved MobileViT deep learning,” <em>Research Square preprint</em>,
+      2023. DOI:
+      <a href="https://doi.org/10.21203/rs.3.rs-2660246/v1">10.21203/rs.3.rs-2660246/v1</a>.
+      Preprint; not treated as a peer-reviewed or contamination-detection
+      result.</li>
+    <li>Ultralytics, “YOLO Performance Metrics,” Ultralytics documentation.
+      <a href="https://docs.ultralytics.com/guides/yolo-performance-metrics/">https://docs.ultralytics.com/guides/yolo-performance-metrics/</a>.
+      Accessed 4 October 2026.</li>
+  </ol>
+  <p class="small">
+    Bibliographic details were checked against DOI/Crossref or arXiv records
+    where available. Repository evidence: <code>docs/DATASETS.md</code>,
+    <code>docs/EVALUATION.md</code>,
+    <code>data/reports/contamination_candidate_comparison.md</code>,
+    <code>ai_models/candidates/mushroom_detection_comparison.json</code>,
+    and the checked-in FastAPI/model configuration. Deployment statements
+    about ESP32-CAM, DHT22, and Supabase are attributed to the project team.
+  </p>
+  <div class="note">
+    <strong>Academic integrity:</strong> this report distinguishes
+    implemented, evaluated, team-reported, pending, and future work. Replace
+    the screenshot placeholders with actual application evidence and verify
+    all dataset/model settings on the final demo machine before submission.
+  </div>
+</body>
+</html>

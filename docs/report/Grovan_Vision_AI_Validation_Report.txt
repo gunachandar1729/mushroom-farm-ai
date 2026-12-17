@@ -1,0 +1,68 @@
+GROVAN VISION AI — FINAL DISSERTATION VALIDATION REPORT
+Validation date: 14 October 2026
+
+SCOPE
+This report records final content, pagination, index, and representative visual
+checks for the editable Word dissertation and its corresponding PDF. The PDF was
+rendered from Microsoft Word after updating document fields and indexes.
+
+DELIVERABLES
+- Grovan_Vision_AI_Final_Dissertation.docx — editable Word document
+- Grovan_Vision_AI_Final_Dissertation.pdf — Word-rendered submission PDF
+- Grovan_Vision_AI_Formatting_Spec.txt — measured reference-format specification
+
+DOCUMENT CHECKS
+- Word and PDF pagination: 71 pages.
+- PDF page size: US Letter (8.5 × 11 inches).
+- Pagination: two unnumbered title pages; preliminary matter numbered iii–xiv;
+  main text numbered 1–57.
+- Structure: nine chapters and Appendices A–P.
+- Indexed content: 11 numbered figures and 31 numbered tables; both Word indexes
+  were refreshed and checked against the captions.
+- Embedded visual assets: 13 inline images.
+- Bibliography: 11 numbered references.
+- PDF text checks found all nine chapter headings, Appendix P, and References;
+  no unfinished “TODO”, “TBD”, “INSERT HERE”, “PLACEHOLDER”, or former
+  incomplete screenshot-caption text was found.
+- A page-by-page text scan found no blank-content pages.
+- Representative visual review covered the title pages, declaration,
+  certificate, executive summary, contents and indexes, chapter openings and
+  body pages, dense tables, architecture/data diagrams, application screenshots,
+  references, appendices, and final page. Reviewed pages showed no apparent
+  clipping or broken table splits.
+- Appendix I’s screenshot mapping now refers to Figures 5–11 and its table
+  caption is complete.
+
+SOFTWARE VERIFICATION EVIDENCE
+The recorded backend test run completed with 103 passed tests and one
+non-failing Pydantic v2 configuration deprecation warning (166.29 seconds).
+This result is repository test evidence, not proof of live cloud connectivity,
+physical-device operation, sensor calibration, or farm-level model accuracy.
+The backend suite was not rerun for this document-only pagination and indexing
+pass.
+
+ITEMS REQUIRING AUTHOR / UNIVERSITY CONFIRMATION
+- The requested dissertation title is “Grovan Vision AI: Smart Mushroom
+  Analytics”, while current repository product references use “MycoField”.
+  Confirm the official project title before submission.
+- Confirm candidate name, registration number, programme/course code, guide
+  name/title, department wording, and submission date against official records.
+- The certificate page is intentionally reserved for authorized signatures;
+  it does not claim that certification or approval has already been granted.
+
+PROJECT EVIDENCE LIMITATIONS
+- The repository does not include the reported ESP32-CAM/device-side firmware
+  or farm-record writer. Supabase live operation was not established by the
+  backend test run, and DHT22 sensor calibration is not measured.
+- Farm-level detector accuracy is not measured. The mushroom candidate was not
+  selected. The contamination candidate was not promoted; there are no
+  confirmed-negative images in the cited candidate dataset, and 107 of its 111
+  test images overlap the older production checkpoint’s training split.
+- Proposed farm-validation and operational-acceptance procedures are labelled
+  as future work, not completed experiments.
+
+VALIDATION OUTCOME
+Document generation, pagination, index coverage, and the representative
+rendered-page checks passed. The administrative confirmations and operational
+evidence limitations above remain open and should be addressed or acknowledged
+before formal submission or any deployment-performance claim.

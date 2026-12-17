@@ -1,0 +1,2 @@
+Trained on one image and one box only. This will overfit and is not suitable for evaluation or deployment.
+No held-out validation or test was run. Ultralytics automatically evaluated on the same training image after the epoch; those metrics are invalid as performance evidence. Production checkpoint was not modified. Do not deploy.

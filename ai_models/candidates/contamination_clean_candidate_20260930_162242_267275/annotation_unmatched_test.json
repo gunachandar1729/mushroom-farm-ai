@@ -1,0 +1,456 @@
+{
+  "images": 111,
+  "ground_truth": 123,
+  "true_positives": 96,
+  "false_positive_count": 15,
+  "false_negative_count": 27,
+  "precision_at_configured_confidence": 0.8648648648648649,
+  "recall_at_configured_confidence": 0.7804878048780488,
+  "false_positive_examples": [
+    {
+      "image": "img_179_jpg.rf.eacfc1821db1f86efdfef77f9848784e.jpg",
+      "class_id": 0,
+      "confidence": 0.2997744083404541,
+      "box": [
+        38.76140594482422,
+        183.40850830078125,
+        543.69140625,
+        604.5804443359375
+      ]
+    },
+    {
+      "image": "img_242_jpg.rf.ae3588e3bb83ae5e9678a8303d6662e9.jpg",
+      "class_id": 0,
+      "confidence": 0.419086217880249,
+      "box": [
+        100.54512023925781,
+        20.002708435058594,
+        463.3091735839844,
+        492.1069641113281
+      ]
+    },
+    {
+      "image": "img_266_jpg.rf.6a26b867c32befce7aa52b4551772b41.jpg",
+      "class_id": 0,
+      "confidence": 0.2521965801715851,
+      "box": [
+        121.48632049560547,
+        235.35995483398438,
+        241.24305725097656,
+        436.59295654296875
+      ]
+    },
+    {
+      "image": "img_275_jpg.rf.ace0b3333b3c70488b8663379c46a792.jpg",
+      "class_id": 0,
+      "confidence": 0.2918255627155304,
+      "box": [
+        270.3417663574219,
+        48.70567321777344,
+        439.6806335449219,
+        396.45599365234375
+      ]
+    },
+    {
+      "image": "img_478_jpg.rf.aeeae66037205e63d2c156c936a24693.jpg",
+      "class_id": 0,
+      "confidence": 0.7430477738380432,
+      "box": [
+        52.86720275878906,
+        23.748741149902344,
+        533.5655517578125,
+        455.9206848144531
+      ]
+    },
+    {
+      "image": "img_478_jpg.rf.ef420bf84d62c642bc79ea84d20c060e.jpg",
+      "class_id": 0,
+      "confidence": 0.33000367879867554,
+      "box": [
+        110.20553588867188,
+        185.46173095703125,
+        587.0289306640625,
+        614.3716430664062
+      ]
+    },
+    {
+      "image": "img_478_jpg.rf.ef420bf84d62c642bc79ea84d20c060e.jpg",
+      "class_id": 0,
+      "confidence": 0.2775495648384094,
+      "box": [
+        113.44402313232422,
+        180.03799438476562,
+        373.26495361328125,
+        602.1051635742188
+      ]
+    },
+    {
+      "image": "img_478_jpg.rf.fdd4cfed36e4770698ef7f6a6a417623.jpg",
+      "class_id": 0,
+      "confidence": 0.7804736495018005,
+      "box": [
+        178.10997009277344,
+        61.210479736328125,
+        622.7332763671875,
+        532.2278442382812
+      ]
+    },
+    {
+      "image": "img_574_jpg.rf.cd86c7e000b504419d9fffd82f44c213.jpg",
+      "class_id": 0,
+      "confidence": 0.6558721661567688,
+      "box": [
+        3.637237548828125,
+        41.89033508300781,
+        450.044921875,
+        482.23822021484375
+      ]
+    },
+    {
+      "image": "img_611_jpg.rf.0d8f2d188a21716074cdf5808f5f4935.jpg",
+      "class_id": 0,
+      "confidence": 0.4485289752483368,
+      "box": [
+        66.19827270507812,
+        180.02928161621094,
+        553.9420166015625,
+        553.310546875
+      ]
+    },
+    {
+      "image": "img_611_jpg.rf.ecaac2b73a35d256e1e6dddd203c0622.jpg",
+      "class_id": 0,
+      "confidence": 0.377880722284317,
+      "box": [
+        351.5619201660156,
+        106.3839340209961,
+        631.154052734375,
+        500.69451904296875
+      ]
+    },
+    {
+      "image": "img_611_jpg.rf.ecaac2b73a35d256e1e6dddd203c0622.jpg",
+      "class_id": 0,
+      "confidence": 0.26250824332237244,
+      "box": [
+        437.9644775390625,
+        104.75276947021484,
+        621.2390747070312,
+        492.71337890625
+      ]
+    },
+    {
+      "image": "img_677_jpg.rf.22e7a61cdc6f93351a944d226d8f8576.jpg",
+      "class_id": 0,
+      "confidence": 0.6505430340766907,
+      "box": [
+        79.4814682006836,
+        7.318840026855469,
+        509.8239440917969,
+        571.4925537109375
+      ]
+    },
+    {
+      "image": "img_677_jpg.rf.26b61ee008450a8991bd942dab0d9f2b.jpg",
+      "class_id": 0,
+      "confidence": 0.9216071367263794,
+      "box": [
+        8.07708740234375,
+        136.12249755859375,
+        570.8887329101562,
+        558.66552734375
+      ]
+    },
+    {
+      "image": "img_677_jpg.rf.4b026b72b16fa5c1d67ed915aa927ef6.jpg",
+      "class_id": 0,
+      "confidence": 0.8086023926734924,
+      "box": [
+        147.36624145507812,
+        66.15730285644531,
+        590.051513671875,
+        640.0
+      ]
+    }
+  ],
+  "false_negative_examples": [
+    {
+      "image": "img_165_jpg.rf.4df7bca2b17c5d90199ec22f10f7747a.jpg",
+      "class_id": 0,
+      "box": [
+        4.000000000000021,
+        194.0,
+        547.0,
+        624.0
+      ]
+    },
+    {
+      "image": "img_262_jpg.rf.4b6c0475a5f6bed7928d8c48374a1fe1.jpg",
+      "class_id": 0,
+      "box": [
+        227.00000000000003,
+        76.00000000000001,
+        510.0,
+        276.0
+      ]
+    },
+    {
+      "image": "img_262_jpg.rf.ca1d55409652b5171a5ad29b47a55b34.jpg",
+      "class_id": 0,
+      "box": [
+        129.99999999999997,
+        364.0,
+        413.0,
+        564.0
+      ]
+    },
+    {
+      "image": "img_262_jpg.rf.ca1d55409652b5171a5ad29b47a55b34.jpg",
+      "class_id": 0,
+      "box": [
+        51.99999999999999,
+        170.0,
+        412.0,
+        379.0
+      ]
+    },
+    {
+      "image": "img_266_jpg.rf.436fba628631834160a67d1fa2c572cf.jpg",
+      "class_id": 0,
+      "box": [
+        203.0,
+        0.0,
+        408.0,
+        120.0
+      ]
+    },
+    {
+      "image": "img_266_jpg.rf.436fba628631834160a67d1fa2c572cf.jpg",
+      "class_id": 0,
+      "box": [
+        212.0,
+        475.0,
+        380.99999999999994,
+        602.0
+      ]
+    },
+    {
+      "image": "img_266_jpg.rf.6a26b867c32befce7aa52b4551772b41.jpg",
+      "class_id": 0,
+      "box": [
+        475.0,
+        259.0,
+        602.0,
+        428.0
+      ]
+    },
+    {
+      "image": "img_275_jpg.rf.97c5c06165c3e8a6223de308d54e2ed3.jpg",
+      "class_id": 0,
+      "box": [
+        0.0,
+        235.99999999999997,
+        115.0,
+        445.0
+      ]
+    },
+    {
+      "image": "img_275_jpg.rf.97c5c06165c3e8a6223de308d54e2ed3.jpg",
+      "class_id": 0,
+      "box": [
+        112.00000000000001,
+        252.0,
+        245.0,
+        448.0
+      ]
+    },
+    {
+      "image": "img_275_jpg.rf.97c5c06165c3e8a6223de308d54e2ed3.jpg",
+      "class_id": 0,
+      "box": [
+        476.0,
+        255.99999999999997,
+        604.0,
+        432.0
+      ]
+    },
+    {
+      "image": "img_275_jpg.rf.ace0b3333b3c70488b8663379c46a792.jpg",
+      "class_id": 0,
+      "box": [
+        235.99999999999997,
+        525.0,
+        445.0,
+        640.0
+      ]
+    },
+    {
+      "image": "img_275_jpg.rf.ace0b3333b3c70488b8663379c46a792.jpg",
+      "class_id": 0,
+      "box": [
+        252.0,
+        395.0,
+        448.0,
+        528.0
+      ]
+    },
+    {
+      "image": "img_275_jpg.rf.ace0b3333b3c70488b8663379c46a792.jpg",
+      "class_id": 0,
+      "box": [
+        255.99999999999997,
+        36.0,
+        432.0,
+        164.0
+      ]
+    },
+    {
+      "image": "img_293_jpg.rf.01e2e69877d70bd5d114288bdcb053ed.jpg",
+      "class_id": 0,
+      "box": [
+        220.0,
+        206.0,
+        387.0,
+        386.0
+      ]
+    },
+    {
+      "image": "img_293_jpg.rf.84903469ff9c5adad5f32b824179d8b4.jpg",
+      "class_id": 0,
+      "box": [
+        254.0,
+        220.0,
+        434.0,
+        387.0
+      ]
+    },
+    {
+      "image": "img_470_jpg.rf.4d0b0134260e4e0f6557ca07fcc710ba.jpg",
+      "class_id": 0,
+      "box": [
+        5.0,
+        290.0,
+        268.0,
+        480.0
+      ]
+    },
+    {
+      "image": "img_470_jpg.rf.639c050334e070caab94c4f352c652df.jpg",
+      "class_id": 0,
+      "box": [
+        160.0,
+        5.0,
+        350.0,
+        268.0
+      ]
+    },
+    {
+      "image": "img_470_jpg.rf.fff8da2eada2dcf1fb50187ba5913a7c.jpg",
+      "class_id": 0,
+      "box": [
+        372.0,
+        160.0,
+        635.0,
+        350.0
+      ]
+    },
+    {
+      "image": "img_478_jpg.rf.aeeae66037205e63d2c156c936a24693.jpg",
+      "class_id": 0,
+      "box": [
+        58.00000000000001,
+        46.99999999999999,
+        278.0,
+        362.0
+      ]
+    },
+    {
+      "image": "img_478_jpg.rf.ef420bf84d62c642bc79ea84d20c060e.jpg",
+      "class_id": 0,
+      "box": [
+        362.0,
+        278.0,
+        582.0,
+        593.0
+      ]
+    },
+    {
+      "image": "img_478_jpg.rf.fdd4cfed36e4770698ef7f6a6a417623.jpg",
+      "class_id": 0,
+      "box": [
+        278.0,
+        58.00000000000001,
+        593.0,
+        278.0
+      ]
+    },
+    {
+      "image": "img_532_jpg.rf.de18d6cb64128e37966d01c6e25a9bfc.jpg",
+      "class_id": 0,
+      "box": [
+        290.0,
+        143.0,
+        510.0,
+        408.0
+      ]
+    },
+    {
+      "image": "img_562_jpg.rf.4279af02c2fe58c03aca306814fb701a.jpg",
+      "class_id": 0,
+      "box": [
+        117.0,
+        251.0,
+        444.00000000000006,
+        466.0
+      ]
+    },
+    {
+      "image": "img_666_jpg.rf.4aeb55e6b674495d58546730e5689656.jpg",
+      "class_id": 0,
+      "box": [
+        139.0,
+        156.0,
+        547.0,
+        596.0
+      ]
+    },
+    {
+      "image": "img_677_jpg.rf.22e7a61cdc6f93351a944d226d8f8576.jpg",
+      "class_id": 0,
+      "box": [
+        140.0,
+        232.0,
+        316.0,
+        423.0
+      ]
+    },
+    {
+      "image": "img_677_jpg.rf.26b61ee008450a8991bd942dab0d9f2b.jpg",
+      "class_id": 0,
+      "box": [
+        232.0,
+        324.00000000000006,
+        423.0,
+        500.0
+      ]
+    },
+    {
+      "image": "img_677_jpg.rf.4b026b72b16fa5c1d67ed915aa927ef6.jpg",
+      "class_id": 0,
+      "box": [
+        324.00000000000006,
+        217.0,
+        500.0,
+        408.0
+      ]
+    }
+  ],
+  "warning": "Unmatched detections are relative to source annotations, not visually verified errors.",
+  "checkpoint": "D:\\mushroom-farm-ai\\ai_models\\candidates\\contamination_clean_candidate_20260930_162242_267275\\weights\\best.pt",
+  "dataset": "data/prepared/contamination_clean",
+  "split": "test",
+  "prediction_confidence_threshold": 0.25,
+  "matching_iou_threshold": 0.5,
+  "image_size": 512,
+  "false_positive_semantics": "Annotation-unmatched predictions only; semantic false positives are NOT MEASURED."
+}

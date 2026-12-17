@@ -1,0 +1,44 @@
+{
+  "kind": "baseline evaluation; no training performed",
+  "model_role": "current production mushroom detector, read-only",
+  "checkpoint_path": "D:\\mushroom-farm-ai\\ai_models\\yolov11\\runs\\mushroom_detector_gpu\\weights\\best.pt",
+  "historical_training_data": "C:\\Users\\Gunachandar\\Desktop\\Mushroom_dataset\\prepared_mushroom_yolo\\data.yaml (path recorded in production args.yaml; no longer present locally)",
+  "training_overlap_with_evaluation_images": "NOT MEASURED; candidate and baseline image sources may overlap, so metrics are diagnostic rather than an independent baseline comparison",
+  "checkpoint_sha256_before": "bd49b6c3d1b6bd1d791e2064accb6d29d3639a2ed8ef25d9c4efdd2d46e6f240",
+  "dataset": "data/prepared/oyster_detection_candidate_v1/data.yaml",
+  "metrics": {
+    "val": {
+      "precision": 0.7573325524690078,
+      "recall": 0.7034739932290182,
+      "map50": 0.7900398709383729,
+      "map50_95": 0.441842302263354,
+      "per_class": {
+        "mushroom": {
+          "precision": 0.7573325524690078,
+          "recall": 0.7034739932290182,
+          "map50_95": 0.441842302263354,
+          "ap50": 0.7900398709383729
+        }
+      }
+    },
+    "test": {
+      "precision": 0.7966284574429859,
+      "recall": 0.7403685092127303,
+      "map50": 0.8104199373258562,
+      "map50_95": 0.4775617144280804,
+      "per_class": {
+        "mushroom": {
+          "precision": 0.7966284574429859,
+          "recall": 0.7403685092127303,
+          "map50_95": 0.4775617144280804,
+          "ap50": 0.8104199373258562
+        }
+      }
+    }
+  },
+  "farm_metrics": "NOT MEASURED",
+  "hard_negative_false_positive_analysis": "NOT MEASURED; this dataset contains no empty/background images",
+  "historical_847x705_4_detection_83.63_baseline": "UNVERIFIED and not used",
+  "production_checkpoint_modified": false,
+  "evaluated_at_utc": "2026-09-30T14:58:41.382592+00:00"
+}

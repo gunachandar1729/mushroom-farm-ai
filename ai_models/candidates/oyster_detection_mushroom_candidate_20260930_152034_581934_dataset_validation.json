@@ -1,0 +1,54 @@
+{
+  "task": "yolo",
+  "data": "D:\\mushroom-farm-ai\\data\\prepared\\oyster_detection_candidate_v1\\data.yaml",
+  "classes": [
+    "mushroom"
+  ],
+  "class_counts": {
+    "train": {
+      "mushroom": 5829
+    },
+    "val": {
+      "mushroom": 1220
+    },
+    "test": {
+      "mushroom": 1194
+    }
+  },
+  "split_counts": {
+    "train": {
+      "images": 388,
+      "label_files": 388,
+      "empty_labels": 0,
+      "objects_by_class": {
+        "mushroom": 5829
+      }
+    },
+    "val": {
+      "images": 83,
+      "label_files": 83,
+      "empty_labels": 0,
+      "objects_by_class": {
+        "mushroom": 1220
+      }
+    },
+    "test": {
+      "images": 84,
+      "label_files": 84,
+      "empty_labels": 0,
+      "objects_by_class": {
+        "mushroom": 1194
+      }
+    }
+  },
+  "image_dimensions": {
+    "1920x1080": 555
+  },
+  "errors": [],
+  "warnings": [],
+  "group_leakage": [],
+  "exact_duplicates": [],
+  "near_duplicate_leakage": [],
+  "near_duplicate_distance": 4,
+  "duplicate_filenames": []
+}

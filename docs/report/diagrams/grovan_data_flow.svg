@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1700" viewBox="0 0 2400 1700" role="img" aria-labelledby="title desc">
+  <title id="title">Grovan Vision AI data flow</title>
+  <desc id="desc">A two-lane vector workflow showing runtime cloud observation history and image detection, followed by a separate manual annotation, dataset validation, candidate training, evaluation, and promotion decision workflow.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1 L12,7 L1,13 Z" fill="#34475e"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1 L12,7 L1,13 Z" fill="#16835d"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #172b45; }
+      .title { font-size: 58px; font-weight: 700; }
+      .subtitle { font-size: 27px; fill: #52647a; }
+      .lane { font-size: 25px; font-weight: 700; letter-spacing: 1.5px; }
+      .head { font-size: 28px; font-weight: 700; }
+      .tag { font-size: 18px; font-weight: 700; letter-spacing: 1px; }
+      .body { font-size: 23px; }
+      .small { font-size: 20px; fill: #52647a; }
+      .card { stroke-width: 3; rx: 22; }
+      .box { stroke-width: 2; rx: 14; }
+      .arrow { fill: none; stroke: #34475e; stroke-width: 5; marker-end: url(#arrow); }
+      .green-arrow { fill: none; stroke: #16835d; stroke-width: 5; marker-end: url(#arrowGreen); }
+      .dashed { fill: none; stroke: #a65a38; stroke-width: 4; stroke-dasharray: 12 10; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="2400" height="1700" fill="#f7f9fc"/>
+  <text x="1200" y="105" text-anchor="middle" class="title">GROVAN VISION AI | DATA FLOW</text>
+  <text x="1200" y="155" text-anchor="middle" class="subtitle">Runtime observation review is separate from offline dataset preparation and model evaluation</text>
+
+  <!-- Runtime lane -->
+  <rect x="80" y="210" width="2240" height="690" rx="26" fill="#eef7f2" stroke="#9cccb5" stroke-width="2"/>
+  <text x="125" y="275" class="lane" fill="#176746">A. RUNTIME | IMAGE-BACKED OBSERVATION AND DETECTION</text>
+
+  <rect x="125" y="340" width="365" height="440" class="card" fill="#ffffff" stroke="#39a37b"/>
+  <circle cx="165" cy="385" r="22" fill="#16835d"/>
+  <text x="165" y="393" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">1</text>
+  <text x="205" y="395" class="head">Cloud records</text>
+  <text x="160" y="460" class="body" font-weight="700">Supabase</text>
+  <text x="160" y="510" class="small">
+    <tspan x="160" dy="0">• Image files / URLs</tspan>
+    <tspan x="160" dy="39">• Observation records</tspan>
+    <tspan x="160" dy="39">• Environmental readings</tspan>
+  </text>
+  <line x1="160" y1="660" x2="455" y2="660" stroke="#d9e5dd" stroke-width="2"/>
+  <text x="160" y="705" class="small">
+    <tspan x="160" dy="0">Device writer is outside</tspan>
+    <tspan x="160" dy="30">this repository.</tspan>
+  </text>
+
+  <rect x="565" y="340" width="365" height="440" class="card" fill="#ffffff" stroke="#5982cf"/>
+  <circle cx="605" cy="385" r="22" fill="#315da7"/>
+  <text x="605" y="393" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">2</text>
+  <text x="645" y="395" class="head">History API</text>
+  <text x="600" y="460" class="body" font-weight="700">FastAPI backend</text>
+  <text x="600" y="510" class="small">
+    <tspan x="600" dy="0">• Retrieves recent records</tspan>
+    <tspan x="600" dy="39">• Excludes rows without</tspan>
+    <tspan x="622" dy="30">an image URL</tspan>
+    <tspan x="600" dy="39">• Fetches cloud/sensor</tspan>
+    <tspan x="622" dy="30">data concurrently</tspan>
+  </text>
+  <rect x="600" y="700" width="295" height="48" class="box" fill="#eef4ff" stroke="#9bb5e8"/>
+  <text x="747" y="731" text-anchor="middle" class="small">Image-backed history</text>
+
+  <rect x="1005" y="340" width="365" height="440" class="card" fill="#ffffff" stroke="#d5a32f"/>
+  <circle cx="1045" cy="385" r="22" fill="#9a6c06"/>
+  <text x="1045" y="393" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">3</text>
+  <text x="1085" y="395" class="head">Human review</text>
+  <text x="1040" y="460" class="body" font-weight="700">Responsive dashboard</text>
+  <text x="1040" y="510" class="small">
+    <tspan x="1040" dy="0">• Browse observations</tspan>
+    <tspan x="1040" dy="39">• Open a farm image</tspan>
+    <tspan x="1040" dy="39">• Review detection output</tspan>
+  </text>
+  <rect x="1040" y="680" width="295" height="68" class="box" fill="#fff8e8" stroke="#e5c66d"/>
+  <text x="1187" y="709" text-anchor="middle" class="small" font-weight="700">User selects an image</text>
+  <text x="1187" y="735" text-anchor="middle" class="small">for inspection</text>
+
+  <rect x="1445" y="340" width="365" height="440" class="card" fill="#ffffff" stroke="#8273c5"/>
+  <circle cx="1485" cy="385" r="22" fill="#6254a5"/>
+  <text x="1485" y="393" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">4</text>
+  <text x="1525" y="395" class="head">Detection request</text>
+  <text x="1480" y="460" class="body" font-weight="700">Backend inference API</text>
+  <text x="1480" y="510" class="small">
+    <tspan x="1480" dy="0">Image is sent to the</tspan>
+    <tspan x="1480" dy="32">configured detector.</tspan>
+  </text>
+  <rect x="1480" y="600" width="295" height="58" class="box" fill="#f2f1ff" stroke="#b6ade0"/>
+  <text x="1627" y="637" text-anchor="middle" class="small" font-weight="700">Mushroom detector</text>
+  <rect x="1480" y="680" width="295" height="58" class="box" fill="#f2f1ff" stroke="#b6ade0"/>
+  <text x="1627" y="717" text-anchor="middle" class="small" font-weight="700">Contamination detector*</text>
+
+  <rect x="1885" y="340" width="390" height="440" class="card" fill="#ffffff" stroke="#c76b75"/>
+  <circle cx="1925" cy="385" r="22" fill="#a94450"/>
+  <text x="1925" y="393" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">5</text>
+  <text x="1965" y="395" class="head">Results &amp; history</text>
+  <text x="1920" y="460" class="body" font-weight="700">Returned for human review</text>
+  <text x="1920" y="510" class="small">
+    <tspan x="1920" dy="0">• Class, confidence, boxes</tspan>
+    <tspan x="1920" dy="39">• Mushroom-positive cloud</tspan>
+    <tspan x="1942" dy="30">image saved with annotation</tspan>
+    <tspan x="1920" dy="39">• History links to the saved</tspan>
+    <tspan x="1942" dy="30">annotated image</tspan>
+  </text>
+  <rect x="1920" y="700" width="320" height="48" class="box" fill="#fff1f2" stroke="#df9ca3"/>
+  <text x="2080" y="731" text-anchor="middle" class="small">Human makes final judgement</text>
+
+  <path d="M490 560 H555" class="green-arrow"/>
+  <path d="M930 560 H995" class="green-arrow"/>
+  <path d="M1370 560 H1435" class="green-arrow"/>
+  <path d="M1810 560 H1875" class="green-arrow"/>
+  <text x="1200" y="845" text-anchor="middle" class="small">* The contamination candidate is not promoted; its dataset has no confirmed negatives and substantial test overlap.</text>
+
+  <!-- Dataset and candidate training lane -->
+  <rect x="80" y="950" width="2240" height="650" rx="26" fill="#f0f3fb" stroke="#aab8d6" stroke-width="2"/>
+  <text x="125" y="1015" class="lane" fill="#425887">B. OFFLINE | ANNOTATION, TRAINING, AND EVALUATION</text>
+
+  <rect x="125" y="1080" width="480" height="360" class="card" fill="#ffffff" stroke="#5982cf"/>
+  <circle cx="170" cy="1125" r="22" fill="#315da7"/>
+  <text x="170" y="1133" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">A</text>
+  <text x="210" y="1135" class="head">Select dataset</text>
+  <text x="165" y="1200" class="body" font-weight="700">Images + label definitions</text>
+  <text x="165" y="1250" class="small">
+    <tspan x="165" dy="0">Keep mushroom and contamination</tspan>
+    <tspan x="165" dy="34">tasks separate. Track source and</tspan>
+    <tspan x="165" dy="34">train / validation / test splits.</tspan>
+  </text>
+  <text x="165" y="1390" class="small" fill="#9a6c06">Unknown empty labels are not negatives.</text>
+
+  <rect x="685" y="1080" width="480" height="360" class="card" fill="#ffffff" stroke="#39a37b"/>
+  <circle cx="730" cy="1125" r="22" fill="#16835d"/>
+  <text x="730" y="1133" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">B</text>
+  <text x="770" y="1135" class="head">Human annotation</text>
+  <text x="725" y="1200" class="body" font-weight="700">Review and label images</text>
+  <text x="725" y="1250" class="small">
+    <tspan x="725" dy="0">Draw / correct boxes, assign</tspan>
+    <tspan x="725" dy="34">classes, and resolve uncertain</tspan>
+    <tspan x="725" dy="34">or empty labels by review.</tspan>
+  </text>
+  <text x="725" y="1390" class="small">Annotation quality requires human audit.</text>
+
+  <rect x="1245" y="1080" width="480" height="360" class="card" fill="#ffffff" stroke="#d5a32f"/>
+  <circle cx="1290" cy="1125" r="22" fill="#9a6c06"/>
+  <text x="1290" y="1133" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">C</text>
+  <text x="1330" y="1135" class="head">Validate &amp; export</text>
+  <text x="1285" y="1200" class="body" font-weight="700">Prepare YOLO dataset</text>
+  <text x="1285" y="1250" class="small">
+    <tspan x="1285" dy="0">Check class IDs, coordinates,</tspan>
+    <tspan x="1285" dy="34">image bounds, files, and split</tspan>
+    <tspan x="1285" dy="34">manifests before training.</tspan>
+  </text>
+  <text x="1285" y="1390" class="small">Export only validated candidate data.</text>
+
+  <rect x="1805" y="1080" width="470" height="360" class="card" fill="#ffffff" stroke="#c76b75"/>
+  <circle cx="1850" cy="1125" r="22" fill="#a94450"/>
+  <text x="1850" y="1133" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">D</text>
+  <text x="1890" y="1135" class="head">Train &amp; evaluate</text>
+  <text x="1845" y="1200" class="body" font-weight="700">Candidate, not deployment</text>
+  <text x="1845" y="1250" class="small">
+    <tspan x="1845" dy="0">Compare on defined splits;</tspan>
+    <tspan x="1845" dy="34">inspect annotation and leakage</tspan>
+    <tspan x="1845" dy="34">limits. Farm metrics are not measured.</tspan>
+  </text>
+  <rect x="1845" y="1370" width="390" height="44" class="box" fill="#fff1f2" stroke="#df9ca3"/>
+  <text x="2040" y="1400" text-anchor="middle" class="small" font-weight="700">Current candidates not promoted</text>
+
+  <path d="M605 1260 H675" class="arrow"/>
+  <path d="M1165 1260 H1235" class="arrow"/>
+  <path d="M1725 1260 H1795" class="arrow"/>
+  <text x="1200" y="1545" text-anchor="middle" class="small">This workflow is separate from runtime inference. Promotion requires separate evidence review and an explicit decision.</text>
+</svg>

@@ -1,0 +1,61 @@
+{
+  "task": "yolo",
+  "data": "data\\prepared\\oyster_maturity_detection_v2\\data.yaml",
+  "classes": [
+    "mature",
+    "immature"
+  ],
+  "class_counts": {
+    "train": {
+      "immature": 3528,
+      "mature": 2301
+    },
+    "val": {
+      "immature": 839,
+      "mature": 355
+    },
+    "test": {
+      "immature": 726,
+      "mature": 493
+    }
+  },
+  "split_counts": {
+    "train": {
+      "images": 398,
+      "label_files": 398,
+      "empty_labels": 0,
+      "objects_by_class": {
+        "immature": 3528,
+        "mature": 2301
+      }
+    },
+    "val": {
+      "images": 84,
+      "label_files": 84,
+      "empty_labels": 0,
+      "objects_by_class": {
+        "immature": 839,
+        "mature": 355
+      }
+    },
+    "test": {
+      "images": 73,
+      "label_files": 73,
+      "empty_labels": 0,
+      "objects_by_class": {
+        "immature": 726,
+        "mature": 493
+      }
+    }
+  },
+  "image_dimensions": {
+    "1920x1080": 555
+  },
+  "errors": [],
+  "warnings": [],
+  "group_leakage": [],
+  "exact_duplicates": [],
+  "near_duplicate_leakage": [],
+  "near_duplicate_distance": 4,
+  "duplicate_filenames": []
+}

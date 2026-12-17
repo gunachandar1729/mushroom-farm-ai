@@ -1,0 +1,334 @@
+{
+  "task": "classification",
+  "data": "data\\mushroom_disease_classification",
+  "classes": [],
+  "class_counts": {
+    "train": {
+      "healthy": 209,
+      "mixed_infected": 216,
+      "single_black_mold": 9,
+      "single_green_mold": 42
+    },
+    "val": {
+      "healthy": 60,
+      "mixed_infected": 62,
+      "single_black_mold": 2,
+      "single_green_mold": 12
+    },
+    "test": {
+      "healthy": 30,
+      "mixed_infected": 31,
+      "single_black_mold": 1,
+      "single_green_mold": 6
+    }
+  },
+  "split_counts": {
+    "train": {
+      "healthy": 209,
+      "mixed_infected": 216,
+      "single_black_mold": 9,
+      "single_green_mold": 42
+    },
+    "val": {
+      "healthy": 60,
+      "mixed_infected": 62,
+      "single_black_mold": 2,
+      "single_green_mold": 12
+    },
+    "test": {
+      "healthy": 30,
+      "mixed_infected": 31,
+      "single_black_mold": 1,
+      "single_green_mold": 6
+    }
+  },
+  "image_dimensions": {
+    "3024x4032": 617,
+    "4032x3024": 63
+  },
+  "errors": [
+    {
+      "issue": "near-duplicate images cross dataset splits",
+      "pairs": [
+        {
+          "first": "data\\mushroom_disease_classification\\train\\healthy\\IMG_3209 2.jpg",
+          "second": "data\\mushroom_disease_classification\\val\\healthy\\IMG_3211 2.jpg",
+          "distance": 2
+        },
+        {
+          "first": "data\\mushroom_disease_classification\\train\\healthy\\IMG_3236 4.jpg",
+          "second": "data\\mushroom_disease_classification\\val\\healthy\\IMG_3235 4.jpg",
+          "distance": 4
+        },
+        {
+          "first": "data\\mushroom_disease_classification\\train\\healthy\\IMG_3250 4.jpg",
+          "second": "data\\mushroom_disease_classification\\test\\healthy\\IMG_3252 4.jpg",
+          "distance": 0
+        },
+        {
+          "first": "data\\mushroom_disease_classification\\train\\healthy\\IMG_3604.jpg",
+          "second": "data\\mushroom_disease_classification\\val\\healthy\\IMG_3605.jpg",
+          "distance": 3
+        },
+        {
+          "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3305 2.jpg",
+          "second": "data\\mushroom_disease_classification\\test\\mixed_infected\\IMG_3307 2.jpg",
+          "distance": 4
+        },
+        {
+          "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3306 2.jpg",
+          "second": "data\\mushroom_disease_classification\\test\\mixed_infected\\IMG_3307 2.jpg",
+          "distance": 2
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "path": "data\\mushroom_disease_classification\\train",
+      "issue": "health classification dataset detected"
+    },
+    {
+      "path": "data\\mushroom_disease_classification\\train\\single_black_mold",
+      "issue": "only 9 images; configured minimum is 20"
+    },
+    {
+      "path": "data\\mushroom_disease_classification\\val",
+      "issue": "health classification dataset detected"
+    },
+    {
+      "path": "data\\mushroom_disease_classification\\val\\single_black_mold",
+      "issue": "only 2 images; configured minimum is 20"
+    },
+    {
+      "path": "data\\mushroom_disease_classification\\val\\single_green_mold",
+      "issue": "only 12 images; configured minimum is 20"
+    },
+    {
+      "path": "data\\mushroom_disease_classification\\test",
+      "issue": "health classification dataset detected"
+    },
+    {
+      "path": "data\\mushroom_disease_classification\\test\\single_black_mold",
+      "issue": "only 1 images; configured minimum is 20"
+    },
+    {
+      "path": "data\\mushroom_disease_classification\\test\\single_green_mold",
+      "issue": "only 6 images; configured minimum is 20"
+    },
+    {
+      "issue": "identical image files appear more than once"
+    }
+  ],
+  "group_leakage": [],
+  "exact_duplicates": [
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3457 2.jpg",
+      "second": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3457 3.jpg",
+      "cross_split": false
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3458 2.jpg",
+      "second": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3458 3.jpg",
+      "cross_split": false
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3467 2.jpg",
+      "second": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3467.jpg",
+      "cross_split": false
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3470 3.jpg",
+      "second": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3470.jpg",
+      "cross_split": false
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3471 3.jpg",
+      "second": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3471.jpg",
+      "cross_split": false
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3472 3.jpg",
+      "second": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3472.jpg",
+      "cross_split": false
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3473 3.jpg",
+      "second": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3473.jpg",
+      "cross_split": false
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3478 3.jpg",
+      "second": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3478.jpg",
+      "cross_split": false
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\single_green_mold\\IMG_3445 2.jpg",
+      "second": "data\\mushroom_disease_classification\\train\\single_green_mold\\IMG_3445 3.jpg",
+      "cross_split": false
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\single_green_mold\\IMG_3446 2.jpg",
+      "second": "data\\mushroom_disease_classification\\train\\single_green_mold\\IMG_3446 3.jpg",
+      "cross_split": false
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\single_green_mold\\IMG_3451 2.jpg",
+      "second": "data\\mushroom_disease_classification\\train\\single_green_mold\\IMG_3451 3.jpg",
+      "cross_split": false
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\single_green_mold\\IMG_3452 2.jpg",
+      "second": "data\\mushroom_disease_classification\\train\\single_green_mold\\IMG_3452 3.jpg",
+      "cross_split": false
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\single_green_mold\\IMG_3453 2.jpg",
+      "second": "data\\mushroom_disease_classification\\train\\single_green_mold\\IMG_3453 3.jpg",
+      "cross_split": false
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\healthy\\IMG_3459 2.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\healthy\\IMG_3459 3.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\healthy\\IMG_3460 3.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\healthy\\IMG_3460 2.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3454 2.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\mixed_infected\\IMG_3454 3.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3455 3.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\mixed_infected\\IMG_3455 2.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3456 3.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\mixed_infected\\IMG_3456 2.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3462 3.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\mixed_infected\\IMG_3462 2.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3463 2.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\mixed_infected\\IMG_3463 3.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3464 2.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\mixed_infected\\IMG_3464 3.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3468 2.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\mixed_infected\\IMG_3468.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3474.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\mixed_infected\\IMG_3474 3.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3475.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\mixed_infected\\IMG_3475 3.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3476 3.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\mixed_infected\\IMG_3476.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3477.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\mixed_infected\\IMG_3477 3.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\val\\single_green_mold\\IMG_3448 2.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\single_green_mold\\IMG_3448 3.jpg",
+      "cross_split": false
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3461 3.jpg",
+      "second": "data\\mushroom_disease_classification\\test\\mixed_infected\\IMG_3461 2.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3465.jpg",
+      "second": "data\\mushroom_disease_classification\\test\\mixed_infected\\IMG_3465 2.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3466.jpg",
+      "second": "data\\mushroom_disease_classification\\test\\mixed_infected\\IMG_3466 2.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3469 2.jpg",
+      "second": "data\\mushroom_disease_classification\\test\\mixed_infected\\IMG_3469.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3479 3.jpg",
+      "second": "data\\mushroom_disease_classification\\test\\mixed_infected\\IMG_3479.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\single_green_mold\\IMG_3447 3.jpg",
+      "second": "data\\mushroom_disease_classification\\test\\single_green_mold\\IMG_3447 2.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\single_green_mold\\IMG_3449 2.jpg",
+      "second": "data\\mushroom_disease_classification\\test\\single_green_mold\\IMG_3449 3.jpg",
+      "cross_split": true
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\single_green_mold\\IMG_3450 2.jpg",
+      "second": "data\\mushroom_disease_classification\\test\\single_green_mold\\IMG_3450 3.jpg",
+      "cross_split": true
+    }
+  ],
+  "near_duplicate_leakage": [
+    {
+      "first": "data\\mushroom_disease_classification\\train\\healthy\\IMG_3209 2.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\healthy\\IMG_3211 2.jpg",
+      "distance": 2
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\healthy\\IMG_3236 4.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\healthy\\IMG_3235 4.jpg",
+      "distance": 4
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\healthy\\IMG_3250 4.jpg",
+      "second": "data\\mushroom_disease_classification\\test\\healthy\\IMG_3252 4.jpg",
+      "distance": 0
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\healthy\\IMG_3604.jpg",
+      "second": "data\\mushroom_disease_classification\\val\\healthy\\IMG_3605.jpg",
+      "distance": 3
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3305 2.jpg",
+      "second": "data\\mushroom_disease_classification\\test\\mixed_infected\\IMG_3307 2.jpg",
+      "distance": 4
+    },
+    {
+      "first": "data\\mushroom_disease_classification\\train\\mixed_infected\\IMG_3306 2.jpg",
+      "second": "data\\mushroom_disease_classification\\test\\mixed_infected\\IMG_3307 2.jpg",
+      "distance": 2
+    }
+  ],
+  "near_duplicate_distance": 4
+}
